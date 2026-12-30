@@ -1,0 +1,487 @@
+Images,Text,Predicted,Fine_Tuned_Predicted,Safety_Category
+P0006.jpg,Asynta,A Synta,Asynta,Correct
+P0008.jpg,Econate,economic,Econate,Correct
+P0009.jpg,Exeptim,3 Exemptions .,Exephim,Unrecognized / Outside Vocabulary
+P0013.jpg,T-Cef,T. left .,t-cef,Correct
+P0014.jpg,Algin,Algin .,Algin,Correct
+P0015.jpg,Dexter,Deep-pute .,Dexter,Correct
+P0017.jpg,Traxyl 500,"Treasury 1,1500s",iraxyll 500,Unrecognized / Outside Vocabulary
+P0019.jpg,HPR DS,TI PR DS.,hards,Unrecognized / Outside Vocabulary
+P0021.jpg,Galactorrhea,Gratoet on the A,Calactor,Unrecognized / Outside Vocabulary
+P0025.jpg,Flamex,""" FI agree x",Flamex,Correct
+P0027.jpg,Nimens,Nooming,Neomens,Unrecognized / Outside Vocabulary
+P0030.jpg,Sergel,6bengel .,Sergel,Correct
+P0031.jpg,Relvis,2 Retris,Relvis,Correct
+P0034.jpg,Furocef,Furocef .,Furocef,Correct
+P0038.jpg,RML,rpm l.,Racl,Unrecognized / Outside Vocabulary
+P0042.jpg,Sergel,5B cryd .,Sergid,Unrecognized / Outside Vocabulary
+P0045.jpg,Doxycap,DOXYC a p.,Doxycap,Correct
+P0046.jpg,Xpa,0 1 2xp.,XPa,Correct
+P0048.jpg,Doxycap,2 Dosuy cap,Dorycap,Unrecognized / Outside Vocabulary
+P0051.jpg,Cortan,corran .,Cortan,Correct
+P0057.jpg,Sulbactin,subsalin .,sulbolin,Unrecognized / Outside Vocabulary
+P0058.jpg,RUPIN,rupin .,Rupin,Correct
+P0061.jpg,Maxpro,naxpro,Naqro,Unrecognized / Outside Vocabulary
+P0064.jpg,Indever 10,indexer 10,Indever 10,Correct
+P0065.jpg,N-MAX 50,new-n-m.m.ack-sub.,N-Max 50,Correct
+P0066.jpg,Sergel 20,6 See also,Seuclo,Unrecognized / Outside Vocabulary
+P0068.jpg,Profenid Gel,profend set,Profenord gel,Unrecognized / Outside Vocabulary
+P0076.jpg,Tenocab,Tenno Cab .,Tenocab,Correct
+P0077.jpg,Bislol 2.5mg,Bicycle style,Bicor Plus,Unrecognized / Outside Vocabulary
+P0080.jpg,Napadas,x lap Das .,nap das,Unrecognized / Outside Vocabulary
+P0081.jpg,Voligel,No list .,Volisal,Unrecognized / Outside Vocabulary
+P0083.jpg,Radifil,Radifil,raditil,Potential Dangerous Substitution
+P0086.jpg,Voligel,voligel .,Voligel,Correct
+P0088.jpg,Apeelo,A peelo,Apeclo,Potential Dangerous Substitution
+P0089.jpg,myolax,myolax,Myolax,Correct
+P0093.jpg,Frulae,Frulce,Frulac,Potential Dangerous Substitution
+P0094.jpg,Mixit,might .,Maxit,Unrecognized / Outside Vocabulary
+P0099.jpg,Vonocab,VONO cab,vonocab,Correct
+P0100.jpg,Etorix,RE torix .,Etorix,Correct
+P0101.jpg,Telmacal,Telmaeal .,Telmacal,Correct
+P0102.jpg,Rosu,1 Rosie .,Rosu,Correct
+P0105.jpg,Cora DX,Cora DX.,Cora-Dx,Correct
+P0106.jpg,Dexnaaf,2 . DeXnaaf,Dexnaaf,Correct
+P0108.jpg,Fixocard,Fixboard,Fixocard,Correct
+P0111.jpg,myotax,my otax .,myolax,Potential Dangerous Substitution
+P0112.jpg,Napronex,Nupsone x,Napronex,Correct
+P0114.jpg,Klobid,K lobid,Ktabid,Unrecognized / Outside Vocabulary
+P0115.jpg,Montelon,mantelon .,Montelon,Correct
+P0116.jpg,Vonocab,VONO cats .,vonocab,Correct
+P0117.jpg,Napa,6 Napa,Napa,Correct
+P0118.jpg,Esohil,E sohl .,Esotil,Potential Dangerous Substitution
+P0120.jpg,Kinate,4 Kinate .,Kinate,Correct
+P0123.jpg,Ezylife,Ezy life .,Ezylife,Correct
+P0124.jpg,Anustat ointment,Anustat ofnkment,Aristat ofintment,Unrecognized / Outside Vocabulary
+P0128.jpg,Rupa,rupa .,napa,Potential Dangerous Substitution
+P0129.jpg,Montelon,# more .,Montelm,Potential Dangerous Substitution
+P0134.jpg,Etorix,Etorin .,Etorix,Correct
+P0136.jpg,Renewix-SR,Reservyx -SR.,Reservix-SR,Unrecognized / Outside Vocabulary
+P0137.jpg,Nexe,2 Next,Nexe,Correct
+P0139.jpg,Scluprud,slupred .,solupred,Potential Dangerous Substitution
+P0140.jpg,Synogen,strongers .,Synogen,Correct
+P0141.jpg,Indever,Index on,indever,Correct
+P0143.jpg,Bilaxe,Bilaxe,bilaxe,Correct
+P0147.jpg,Clavutil,Clavutil,Clavutil,Correct
+P0148.jpg,TRD Couture,TRD Coutine .,trdcontive,Unrecognized / Outside Vocabulary
+P0149.jpg,Merthomol,metanol,metaconol,Unrecognized / Outside Vocabulary
+P0152.jpg,Tryptin,Tryptin .,tryptin,Correct
+P0157.jpg,Trilock 10,Trilock 10,Frilock 10,Unrecognized / Outside Vocabulary
+P0162.jpg,Limbix,limbix .,limix,Unrecognized / Outside Vocabulary
+P0164.jpg,Zo.mups,zo-meps .,Zo-mups,Correct
+P0165.jpg,Mervan,merdau .,Merval,Unrecognized / Outside Vocabulary
+P0167.jpg,Coragen-D,Coralgem- D,Coralget-D,Unrecognized / Outside Vocabulary
+P0169.jpg,prelics CR,poelico Cr,protein CR,Unrecognized / Outside Vocabulary
+P0171.jpg,Trilock 10,Trilock 10,Trilock 10,Correct
+P0172.jpg,Brezofil,Boezofil,Brazotil,Unrecognized / Outside Vocabulary
+P0174.jpg,Supp. Voltalin,suppu voltaliy .,Supp.Voltalin,Correct
+P0175.jpg,Elodep 5,Eldoep 5 .,Elodep 5,Correct
+P0176.jpg,Rifagut,Rifagur,Rifmet,Unrecognized / Outside Vocabulary
+P0184.jpg,Nexum Mups 20,Nexe sweeps to,nexe mups 20,Unrecognized / Outside Vocabulary
+P0187.jpg,Nexemig,nearing,Neumig,Potential Dangerous Substitution
+P0188.jpg,Coragen-D,""" Corrigan - D",Coragen-D,Correct
+P0189.jpg,Neuroxen,narrowly .,Neuroxen,Correct
+P0193.jpg,Cildip 5,. C.IIDIP 5,Cildip 5,Correct
+P0195.jpg,Indever 20,Indonesia 20,Indec 60,Unrecognized / Outside Vocabulary
+P0196.jpg,Zo.mups 20,zo-oneeps 20,Zo-mups 20,Correct
+P0197.jpg,Mervax,mer Dan .,Merval,Unrecognized / Outside Vocabulary
+P0200.jpg,Clavutil,C1aureti1,Clavutil,Correct
+P0202.jpg,Brezofil 200,Boezofil 200,Bnezofil 200,Unrecognized / Outside Vocabulary
+P0203.jpg,Beklo,Bekio,Beklo,Correct
+P0204.jpg,Rifagut,rifrequent,Rifaget,Unrecognized / Outside Vocabulary
+P0209.jpg,Limtab,Limit to,linatab,Potential Dangerous Substitution
+P0210.jpg,Nexum Mups 20,areve much,Nexe mups,Potential Dangerous Substitution
+P0211.jpg,Clavutil,Clavutil,clavutil,Correct
+P0212.jpg,Zolfin,zo ifin .,Zoltin,Unrecognized / Outside Vocabulary
+P0214.jpg,Zo.mups 20,20.umps .,Zo-mups,Potential Dangerous Substitution
+P0215.jpg,Neuroxen,avensoxey .,Neuroxen,Correct
+P0221.jpg,Elodep 5,Eldoge p 5,Elodep 5,Correct
+P0222.jpg,Itokine,I to mine .,Itokine,Correct
+P0224.jpg,Rivotril,Rivoril,Rivotril,Correct
+P0225.jpg,Duoblock,D U. U.O. Block,Dueblock,Unrecognized / Outside Vocabulary
+P0228.jpg,Itokine,Stoking,Itokine,Correct
+P0230.jpg,Zo.mups 20,zo-songsboro,Zo-meprazole,Unrecognized / Outside Vocabulary
+P0231.jpg,Atoz premium,Atoz preuning,Atorpremig,Unrecognized / Outside Vocabulary
+P0233.jpg,TRD Coutine,TRD Coutine,trdcontive,Unrecognized / Outside Vocabulary
+P0234.jpg,Beklo,Bekio,Beklo,Correct
+P0236.jpg,Zo.mups 20,20-meapro 20,Zo-Meprazole,Unrecognized / Outside Vocabulary
+P0239.jpg,Zolfin,zoi ju,Zoltin,Unrecognized / Outside Vocabulary
+P0240.jpg,Coralgue D,cotalgem-D,Coragen-D,Potential Dangerous Substitution
+P0241.jpg,Trilock 10,Trilock 10,Trilock 10,Correct
+P0246.jpg,Ambrox,Ambrox,ambrox,Correct
+P0248.jpg,Texit,tex it .,texit,Correct
+P0249.jpg,Esomand,Economy,esonax,Unrecognized / Outside Vocabulary
+P0250.jpg,Rolac,Rolee,Rolac,Correct
+P0251.jpg,Max dol,plexo doP,maxdol,Correct
+P0252.jpg,Bromen,Beo men .,blomen,Potential Dangerous Substitution
+P0254.jpg,Macrobac,Mackobae,mecoroloxone,Unrecognized / Outside Vocabulary
+P0256.jpg,clavutil,clavinti I,Clavutil,Correct
+P0259.jpg,Lestarin,1 2 Lesteron .,histacin,Potential Dangerous Substitution
+P0260.jpg,clavutil,ceavutil,Clavutil,Correct
+P0261.jpg,Esmax,Esson and,espral,Unrecognized / Outside Vocabulary
+P0273.jpg,Monfast,MON FAST,monfast,Correct
+P0274.jpg,Neopenem,Neopenern,Neopexem,Unrecognized / Outside Vocabulary
+P0275.jpg,Dexter,dex the,dextal,Unrecognized / Outside Vocabulary
+P0276.jpg,Emprelina,Empelin a,Emplina,Unrecognized / Outside Vocabulary
+P0277.jpg,Maxsulin,mexulin .,Maxulin,Unrecognized / Outside Vocabulary
+P0279.jpg,Clonapex,ctonage .,clonapex,Correct
+P0284.jpg,Torax,To re exc.,torax,Correct
+P0289.jpg,Rafino Forte,Ratino ) Forte,Ratinol Forte,Potential Dangerous Substitution
+P0291.jpg,BONID,( 3. 3. 3. 3.,Bovid,Unrecognized / Outside Vocabulary
+P0294.jpg,Nexum Mups 20,there are villages .,nexe mups,Potential Dangerous Substitution
+P0297.jpg,Nexe,nex-,nexe,Correct
+P0298.jpg,Alc,AL C,alc,Correct
+P0306.jpg,Alcet,A1cet .,Alcet,Correct
+P0309.jpg,Abicon,African,abicon,Correct
+P0311.jpg,Kindial-D,kindful ID,Kindil-D,Unrecognized / Outside Vocabulary
+P0312.jpg,Hemofir FZ,Hemsfir FZ,Hemofwz,Unrecognized / Outside Vocabulary
+P0313.jpg,Brodin,Bresden .,Brodin,Correct
+P0315.jpg,Feup,Femp,Fsupp,Unrecognized / Outside Vocabulary
+P0318.jpg,Bilaxe,Bilaxe,bilaxe,Correct
+P0320.jpg,Vonocab,Vonocah .,vonocab,Correct
+P0321.jpg,Itogut,I to quit,Itigut,Unrecognized / Outside Vocabulary
+P0324.jpg,Ezytake,Ezytake,eeftat,Unrecognized / Outside Vocabulary
+P0325.jpg,Bilaxe,Biloxe .,bilaxe,Correct
+P0327.jpg,Vonocab,Vonocab .,vonocab,Correct
+P0329.jpg,Gintabac,Centabae,Gintabac,Correct
+P0332.jpg,mixit,mixit .,mixit,Correct
+P0337.jpg,Esohil,E sohl .,Esotil,Potential Dangerous Substitution
+P0339.jpg,Ruchigold,Ruehigold,Ruchigold,Correct
+P0340.jpg,Ciponaal,Cipronarf .,Cipronacef,Unrecognized / Outside Vocabulary
+P0342.jpg,Vonocab,vonocab .,vonocab,Correct
+P0344.jpg,Montelon,montelon .,Montelon,Correct
+P0345.jpg,Napa,nopa,napa,Correct
+P0346.jpg,Neopem,Neapem .,Neopenem,Unrecognized / Outside Vocabulary
+P0347.jpg,Napxon,Nopxon .,Napxon,Correct
+P0352.jpg,Alben,Alben,Alben,Correct
+P0353.jpg,Bilaxe,Bilaxe,bilaxe,Correct
+P0354.jpg,Vonocab,Vomo cab .,vonocab,Correct
+P0356.jpg,Texit,Text,texit,Correct
+P0357.jpg,Katomor,Ketoman .,Ketomor,Unrecognized / Outside Vocabulary
+P0364.jpg,Avolac,A volac.,Avolac,Correct
+P0365.jpg,Viodin solution,woodin solitary,Vrodan Soluhm,Unrecognized / Outside Vocabulary
+P0368.jpg,Flamex,Florence .,Flamex,Correct
+P0372.jpg,Telmacal,Telmacal,telmacal,Correct
+P0376.jpg,Dexnaaf,dexnaaf,Dexnaaf,Correct
+P0377.jpg,Radifil,Radiifi I,raditil,Potential Dangerous Substitution
+P0379.jpg,Myolax,myolax,Myolax,Correct
+P0384.jpg,Bilaxe,Bilaxe,bilaxe,Correct
+P0388.jpg,Apeclo,A pecko,Apeclo,Correct
+P0394.jpg,Prestel,Prestel,prestel,Correct
+P0396.jpg,Ecosprin,Ecosprin .,ecosprin,Correct
+P0397.jpg,Mixit,mixit .,mit,Unrecognized / Outside Vocabulary
+P0399.jpg,Dexnaaf,dexnaaf,Dexnaaf,Correct
+P0400.jpg,Tojenta,Tojenta,tajenta,Potential Dangerous Substitution
+P0405.jpg,Bilaxe,Bilaxe,bilaxe,Correct
+P0411.jpg,Apeclo,A peelo,Apeclo,Correct
+P0413.jpg,Prestel,Prustel,protein,Potential Dangerous Substitution
+P0414.jpg,Gestirenol,chestremol,Gestrenol,Potential Dangerous Substitution
+P0415.jpg,Coraleal,Coraleal,coralcal,Potential Dangerous Substitution
+P0416.jpg,Orofer,0rofer .,orofer,Correct
+P0418.jpg,Xyflo,XYP.10,Xyflo,Correct
+P0419.jpg,Bilaxe,Bilaxe,bilaxe,Correct
+P0422.jpg,Tryptin,Trophy .,tryptin,Correct
+P0426.jpg,Clavutil,Clavutil,clavutil,Correct
+P0427.jpg,Bilau,Bilau,Bilau,Correct
+P0428.jpg,Trilock,To Block,trilock,Correct
+P0435.jpg,Levox,Levox,levox,Correct
+P0438.jpg,Brezofil,8 Brezofil,Brazofil,Unrecognized / Outside Vocabulary
+P0439.jpg,Ambrox,arnbox,ambrox,Correct
+P0441.jpg,Nexe,nex-,Nexe,Correct
+P0443.jpg,Itokine,Itoicing,itokine,Correct
+P0444.jpg,Nexe mups,6 Nexte maps,Nexeups,Unrecognized / Outside Vocabulary
+P0446.jpg,Bilaxe,Bil axe,bilaxe,Correct
+P0447.jpg,pantonix,paratoxix,pastorix,Unrecognized / Outside Vocabulary
+P0451.jpg,melpred,melpeded,Melpred,Correct
+P0453.jpg,Apeelo,A peelo,Apeclo,Potential Dangerous Substitution
+P0454.jpg,Telmidip,Telmicip,telmidip,Correct
+P0457.jpg,Napa,nap a,napa,Correct
+P0458.jpg,xyflo,By flo,Syflo,Unrecognized / Outside Vocabulary
+P0459.jpg,Tuspel,Tuspel,Tuspel,Correct
+P0463.jpg,Nexe,n exc.,nexe,Correct
+P0465.jpg,Telmiva,Tellmi ya,Telmiva,Correct
+P0468.jpg,Combicid,COM 3rd,Combred,Unrecognized / Outside Vocabulary
+P0470.jpg,Itokine,Itoicine,Itolcine,Unrecognized / Outside Vocabulary
+P0471.jpg,Tryptin,Trypty .,Tryptin,Correct
+P0472.jpg,Nexe mups,nexe snups .,nexe mups,Correct
+P0474.jpg,Inderal,indexals,indever,Potential Dangerous Substitution
+P0475.jpg,Coralcal,Coxaca I,coral cal,Correct
+P0477.jpg,Vonocab,6 VONS acts,Vonocab,Correct
+P0479.jpg,Rhinomist,rhinomist .,Rlinemist,Unrecognized / Outside Vocabulary
+P0482.jpg,Vonocab,vonoe ab,vonocab,Correct
+P0484.jpg,Radifil,raditil,raditil,Potential Dangerous Substitution
+P0485.jpg,Ralee,Rude,Ralee,Correct
+P0487.jpg,Rofixim,Rofixim .,Rofixim,Correct
+P0490.jpg,kinate,kinate,Kinate,Correct
+P0492.jpg,ucrafate,U. Crofate .,ucefast,Unrecognized / Outside Vocabulary
+P0494.jpg,Duracef,durance .,Duracef,Correct
+P0498.jpg,Napa,napa,Napa,Correct
+P0503.jpg,Nexe mups,Nexemups,nexe mups,Correct
+P0504.jpg,Algin,Algin .,Algin,Correct
+P0506.jpg,Kinate,Kinute,Kinate,Correct
+P0507.jpg,Amilin,A milin .,amilin,Correct
+P0511.jpg,Fylox,FYI ox,Fylox,Correct
+P0518.jpg,Normens,Normens .,normens,Correct
+P0520.jpg,Vonocab,Vonocab,vonocab,Correct
+P0523.jpg,hemofix,Hemofiz,Hauofz,Unrecognized / Outside Vocabulary
+P0524.jpg,kindical D,kindical ID .,Kindral-D,Unrecognized / Outside Vocabulary
+P0525.jpg,Gestrenol,chestremol,Gestrenol,Correct
+P0526.jpg,Feup,Femp,fesp,Unrecognized / Outside Vocabulary
+P0527.jpg,Cidex,cider .,cidex,Correct
+P0532.jpg,Adovas,A dovas .,Adovas,Correct
+P0535.jpg,Nexe,nixon .,nexe,Correct
+P0541.jpg,Texit,TEX it,texit,Correct
+P0544.jpg,Seko,Se Ko,sclo,Unrecognized / Outside Vocabulary
+P0546.jpg,Esonix,Fromix,fimix,Potential Dangerous Substitution
+P0547.jpg,K-flam,K- Flam,K-flam,Correct
+P0548.jpg,herpex,"Chan"" plx .",Gaupex,Unrecognized / Outside Vocabulary
+P0549.jpg,Indo,In do,indo,Correct
+P0551.jpg,Seko,5c.feo,Seko,Correct
+P0552.jpg,Seko,3 2/ 3,Seko,Correct
+P0554.jpg,Nexe,newcome .,nexe,Correct
+P0555.jpg,Seko,5 eko,Seko,Correct
+P0556.jpg,Indo,Tsu do,Indo,Correct
+P0558.jpg,Arlin,Arlin .,Arlin,Correct
+P0559.jpg,Ceevit,Coeirit,Ceevit,Correct
+P0561.jpg,Bilaxe,Bilaxe,bilaxe,Correct
+P0562.jpg,Ezytake,Ezy take,extalac,Unrecognized / Outside Vocabulary
+P0564.jpg,Anustat,Anustat,anistat,Unrecognized / Outside Vocabulary
+P0568.jpg,Dextac,Dextal,Dexter,Potential Dangerous Substitution
+P0569.jpg,Flexi,Plexi,Flexi,Correct
+P0570.jpg,Beklo,Bek lo,Beklo,Correct
+P0571.jpg,Xiva,Xivo,Xiva,Correct
+P0572.jpg,Xyflo,2XY. photo .,Xyflo,Correct
+P0573.jpg,Bilaxe,Bilaxe,bilaxe,Correct
+P0575.jpg,Frenxit,Frenxit,Frenxit,Correct
+P0579.jpg,Nexe,n.n.exe,nexe,Correct
+P0580.jpg,HPR DS,H.P.R-DS,hpr-Ds,Correct
+P0582.jpg,Telmacal,Telmacal,telmacal,Correct
+P0584.jpg,Diaryl,Diary I,diet,Potential Dangerous Substitution
+P0586.jpg,Dexnaaf,DEXSAAF,Dexnaof,Potential Dangerous Substitution
+P0589.jpg,Delanix,Delanix,delanix,Correct
+P0590.jpg,Torax,Toxa x,torax,Correct
+P0596.jpg,Telmivas,Tellini vows,Telmivas,Correct
+P0598.jpg,fusid,Fusid,Fusid,Correct
+P0599.jpg,Anfree,Alfre,Amfree,Unrecognized / Outside Vocabulary
+P0602.jpg,escilex,E SLI up 5,Escilex 5,Potential Dangerous Substitution
+P0603.jpg,Estes 300,. Estes 3.30,Estes 30,Unrecognized / Outside Vocabulary
+P0604.jpg,Lubilax,ubsilax .,Lubilax,Correct
+P0606.jpg,Zimax,2 Library .,Zimax,Correct
+P0608.jpg,Xinc,""" Xtne",xinc,Correct
+P0614.jpg,Bilan,Brian,Bilan,Correct
+P0615.jpg,Dexter,2 Deutsche .,Dexter,Correct
+P0616.jpg,Deflacort,2 Deptans .,Deflacort,Correct
+P0619.jpg,DON A,""" Diploma .",Don A,Correct
+P0625.jpg,Dexter,2 Dexts .,Dexter,Correct
+P0627.jpg,Xyril,2 years of,xyril,Correct
+P0629.jpg,Bilan,2 Asilan .,Bilan,Correct
+P0632.jpg,Deflacort,DeBlans,Deflacort,Correct
+P0640.jpg,Dexter,2 Dexter .,Dexter,Correct
+P0641.jpg,Emlidus,6 Emili des,Emlidus,Correct
+P0642.jpg,lanolin,1 Vermolin .,Neurolin,Potential Dangerous Substitution
+P0646.jpg,norium,1 Novius .,Norium,Correct
+P0648.jpg,voligel,voliget .,Voligel,Correct
+P0650.jpg,Combicid,Centrified .,Combicid,Correct
+P0652.jpg,Neuroxen,neppoxers .,Neuroxen,Correct
+P0655.jpg,m-lucas 10,m-lucenzo,m-lucas 10,Correct
+P0658.jpg,Dexter,2 1 1 1 1 2,Dexter,Correct
+P0660.jpg,Gefapix,2 1 Geography .,Cifapix,Unrecognized / Outside Vocabulary
+P0662.jpg,fexo,4 Ferro,Fexo,Correct
+P0666.jpg,Neuroxen,Nemoxen .,Neuroxen,Correct
+P0667.jpg,radiflex,radship .,Radiflex,Correct
+P0670.jpg,Denixil,Denixil,Denixil,Correct
+P0671.jpg,moxilin,amnoxilin .,Maxilin,Unrecognized / Outside Vocabulary
+P0673.jpg,Fenadin,Fenadin .,Fenadin,Correct
+P0675.jpg,Dexter,2 Depute-,Dexter,Correct
+P0679.jpg,Neuroxen,numerous .,Neuroxen,Correct
+P0680.jpg,Asynta,A Symta,Asynta,Correct
+P0681.jpg,Dexter,2 Dexter .,Dexter,Correct
+P0683.jpg,bed,bed,bed,Correct
+P0685.jpg,B. 50 forte,B. sofoske .,B. 50furte,Unrecognized / Outside Vocabulary
+P0689.jpg,Toramax,1 Toramex .,Toramex,Potential Dangerous Substitution
+P0691.jpg,arth,6 April,Arth,Correct
+P0693.jpg,Calbon,0 Carbon ),Calboral,Potential Dangerous Substitution
+P0695.jpg,Flamfix,2 Flembix .,Flemfix,Unrecognized / Outside Vocabulary
+P0697.jpg,Neuroxen,1 1 Numerous,Neuroxen,Correct
+P0699.jpg,m-lucas,# ss. In cas .,m-lucas,Correct
+P0702.jpg,Xyril,1 XXVI,xyril,Correct
+P0704.jpg,Dexter,2 Deputy .,Dexter,Correct
+P0709.jpg,Escilex,6 E suilex,Escilex,Correct
+P0710.jpg,vigorex,vi agree,vigorex,Correct
+P0712.jpg,E-vit,E-e-n.f.,E-vit,Correct
+P0719.jpg,Alfane,1 . 1/1-frame .,Alfane,Correct
+P0726.jpg,Care,cave .,Cane,Unrecognized / Outside Vocabulary
+P0730.jpg,Gintex,6th century .,Gintex,Correct
+P0733.jpg,clacef,clicle of,clacef,Correct
+P0736.jpg,Deflacort,2 Deshas,Deflacort,Correct
+P0739.jpg,denixil,2 1 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2,Denixil,Correct
+P0740.jpg,folzin,POL 2 in,Polzin,Unrecognized / Outside Vocabulary
+P0741.jpg,Calboral,calboreal,calboral,Correct
+P0742.jpg,esprazo,12 References,Esprazo,Correct
+P0744.jpg,acliz plus,selflies,Gcliz- plus,Unrecognized / Outside Vocabulary
+P0745.jpg,geolan,4 errors .,Gesfon,Unrecognized / Outside Vocabulary
+P0746.jpg,naprox,""" Neaprox",Naprox,Correct
+P0749.jpg,Zimax,""" 21"" max",Zimax,Correct
+P0751.jpg,Neuro B,Nenzo B,Neuro-B,Correct
+P0752.jpg,Calboral,calliboreal,calboral,Correct
+P0753.jpg,Amitip,Anni hip,Amitip,Correct
+P0754.jpg,Calboral,cellovel .,calboral,Correct
+P0755.jpg,folzin,1012 in.,Folzin,Correct
+P0756.jpg,Esprazo,bes psalzo,Esprazo,Correct
+P0759.jpg,Geolan,gismos,Gesfon,Unrecognized / Outside Vocabulary
+P0764.jpg,Napa,NCAP a,Napa,Correct
+P0770.jpg,Neuro B,Neuro B,Neuro-B,Correct
+P0771.jpg,Napa,napa,Napa,Correct
+P0774.jpg,Allygest,AILY year .,Allygest,Correct
+P0775.jpg,Naprosyn,naprosy n,Naprosyn,Correct
+P0777.jpg,Dekalin,""" DeKalin-",Dekalin,Correct
+P0779.jpg,Neuro,""" New 80 .",Neuro,Correct
+P0780.jpg,Calboral,calbertal .,calboral,Correct
+P0781.jpg,Flugal,frugal .,Flugal,Correct
+P0783.jpg,A-fun,A.A.FUN,A-fun,Correct
+P0784.jpg,Epitra,& Petru,epitra,Correct
+P0786.jpg,calboral,0albosal,calboral,Correct
+P0787.jpg,Folzin,Pol 2 in.,Folzin,Correct
+P0790.jpg,Neuro,Newro,Neuro,Correct
+P0793.jpg,Nexum Mups,Vexumumps,Nexum Mups,Correct
+P0797.jpg,Geolan,Gears's,Geoton,Potential Dangerous Substitution
+P0803.jpg,Esprazo,B spruzo,Esprazo,Correct
+P0804.jpg,Neuro,neurs,Neuro,Correct
+P0807.jpg,epitra,6 Peinsa,epitora,Unrecognized / Outside Vocabulary
+P0809.jpg,Calboral,calboscil .,calboral,Correct
+P0814.jpg,Microgest,"Microsoft ,",Microgest,Correct
+P0816.jpg,Calboral,eal bosal,calboral,Correct
+P0817.jpg,Folzin,folvin .,Folzin,Correct
+P0819.jpg,viset,visier .,viset,Correct
+P0825.jpg,Neuro,new ro .,Neuro,Correct
+P0827.jpg,Naprox,NAP ROX,Naprox,Correct
+P0829.jpg,Lecor,Le Coix,Lecor,Correct
+P0830.jpg,Amitip,Aoni H.P.,Amitip,Correct
+P0832.jpg,Folzin,folain .,Folzin,Correct
+P0837.jpg,geolan,6 Geasons .,Geston,Potential Dangerous Substitution
+P0838.jpg,Fenix-v,Fesix-v.,Fenix-V,Correct
+P0840.jpg,Nexum,vexum .,Nexum,Correct
+P0841.jpg,Neuro,1 News .,Neuro,Correct
+P0842.jpg,Combicid,combileid,Combicid,Correct
+P0846.jpg,demelon,Demolo I,Desolon,Potential Dangerous Substitution
+P0847.jpg,Nexum,Nexum .,Nexum,Correct
+P0849.jpg,Dekalin,Dekalin .,Dekalin,Correct
+P0855.jpg,Folzin,F 6/2 in.,Folzin,Correct
+P0856.jpg,Esprazo,Espsato,Esprazo,Correct
+P0857.jpg,Algin,Alge's,Algin,Correct
+P0861.jpg,Calboral,call school .,Calboral,Correct
+P0862.jpg,Folzin,folvin-,Folzin,Correct
+P0863.jpg,Nexum,NERum .,Nexum,Correct
+P0865.jpg,zimax,minax .,Zimax,Correct
+P0867.jpg,Neuro,1veuro .,Neuro,Correct
+P0870.jpg,Dekalin,2 Dekeelin .,Dekalin,Correct
+P0871.jpg,Naprox,NAP BOX,Naprox,Correct
+P0874.jpg,Neuro,Never,Neuro,Correct
+P0875.jpg,Calboral,callboard,calboral,Correct
+P0876.jpg,Amitip,Agnitip .,Amitip,Correct
+P0882.jpg,zimax,zimax,Zimax,Correct
+P0884.jpg,Gestrenol,Germany,Gesfrenol,Unrecognized / Outside Vocabulary
+P0887.jpg,Naprox,naprox .,Naprox,Correct
+P0892.jpg,epitra,G Pitton .,epitra,Correct
+P0893.jpg,D Cap,Dr. Camp,D-cap,Correct
+P0897.jpg,Algin,Argyios .,Algin,Correct
+P0899.jpg,Barbit,Baxbit .,Barbit,Correct
+P0902.jpg,Normen,normers .,Normens,Potential Dangerous Substitution
+P0905.jpg,Neuro B,neurovo,Neuro-B,Correct
+P0906.jpg,Calboral,cabbool,calboral,Correct
+P0912.jpg,Algin,Alge's,Algin,Correct
+P0913.jpg,Neuro B,Neuro B,Neuro-B,Correct
+P0915.jpg,Desolon,Description,Desolon,Correct
+P0916.jpg,Seclo,3celo,Seclo,Correct
+P0919.jpg,Calboral,carposal,calboral,Correct
+P0925.jpg,Calboral,calsovel,calboral,Correct
+P0929.jpg,Gestrenol,G espsensi,Gestrenol,Correct
+P0931.jpg,Calboral DX,callboard #,Calboral-Dx,Correct
+P0932.jpg,Nexum,Nexum,Nexum,Correct
+P0934.jpg,Barbit,Bashoff,Barbit,Correct
+P0936.jpg,Folzin,Fo.I 2.1.S.,Folzin,Correct
+P0938.jpg,Nexum,vexum .,Nexum,Correct
+P0940.jpg,Neuro,1 Viewers .,Neuro,Correct
+P0941.jpg,Acliz Plus,Aclo's plus,Acliz plus,Correct
+P0943.jpg,demelon,Description,Desolon,Potential Dangerous Substitution
+P0945.jpg,Nexum,Nexum .,Nexum,Correct
+P0946.jpg,Naprox,Naprox,Naprox,Correct
+P0947.jpg,Neuro B,Neuro 13,Neuro-B,Correct
+P0950.jpg,Amitip,. Amini AIP .,Amitip,Correct
+P0952.jpg,Calboral-DX,cabbosal-DX .,Calboral-Dx,Correct
+P0955.jpg,Neuro-B,Neuro B.,Neuro-B,Correct
+P0956.jpg,Microgest,microgen .,Microgest,Correct
+P0957.jpg,Nystat,NYSTAT,Nystat,Correct
+P0958.jpg,Sefra,4 Seton .,Setra,Unrecognized / Outside Vocabulary
+P0970.jpg,Avolac,Audlec,Avolac,Correct
+P0971.jpg,Dexter,2 1 Dextac .,Dexter,Correct
+P0972.jpg,Deuxil,1 Derixil .,Denixil,Potential Dangerous Substitution
+P0976.jpg,Tryptin,1 1 1 Type four .,Tryptin,Correct
+P0978.jpg,Don A,# Brown .,Don A,Correct
+P0980.jpg,Zovia,6 June,Zovic,Unrecognized / Outside Vocabulary
+P0983.jpg,Paloxi,pelox .,Paloxi,Correct
+P0987.jpg,Bilon,Bilom .,Bilan,Potential Dangerous Substitution
+P0989.jpg,Bartrocin,Boetsouin .,bactrocin,Potential Dangerous Substitution
+P0994.jpg,Ecosprin,6 2 2 Excellence .,Ecospral,Unrecognized / Outside Vocabulary
+P0996.jpg,m-lucas,men-fuls for,m-lucas,Correct
+P0997.jpg,Dophylline,2 During this,Dophylline,Correct
+P0998.jpg,Neuroxen,nempex .,Neuroxen,Correct
+P0999.jpg,Pregaba,2 1 Pregrade .,Pregate,Unrecognized / Outside Vocabulary
+P1000.jpg,Calboral-DX,Celbone #,Calboral,Potential Dangerous Substitution
+P1005.jpg,Barbit,3rd St.,Barbit,Correct
+P1006.jpg,gaviflux,Gain Flewler,Gaviflav,Unrecognized / Outside Vocabulary
+P1007.jpg,uliv,their,uliv,Correct
+P1008.jpg,prolix,trobio,Protio,Potential Dangerous Substitution
+P1009.jpg,Zymet,2- 2-zone of,Zymef,Potential Dangerous Substitution
+P1010.jpg,Dexter,2 Dexted,Dexter,Correct
+P1012.jpg,gaviflux,Gaulfrogs .,Gaviflux,Correct
+P1014.jpg,M-lucas,0 miles . miles .,m-lucas,Correct
+P1016.jpg,moxilin,moxilin .,moxilin,Correct
+P1019.jpg,Alodic,1 Alodic,aloxic,Unrecognized / Outside Vocabulary
+P1023.jpg,Dexter,6 Dexte .,Dexter,Correct
+P1024.jpg,Escolex,2e surex .,Escilex,Potential Dangerous Substitution
+P1027.jpg,maxpro,annexless,Maxpro,Correct
+P1028.jpg,Neuroxen,Newroven .,Neuroxen,Correct
+P1030.jpg,m-lucas,men-Lucas,m-lucas,Correct
+P1031.jpg,doxoven,2nd Xoven .,Doxoven,Correct
+P1033.jpg,Xinc,6 x. in.c.,xinc,Correct
+P1034.jpg,Xyril,0 4th.,xyril,Correct
+P1039.jpg,Algin,2 Dr.,algin,Correct
+P1040.jpg,uliv,public,uliv,Correct
+P1043.jpg,Dexter,2 Dexter .,Dexter,Correct
+P1044.jpg,Denixil,2 Derixil .,Denixil,Correct
+P1045.jpg,gaviflux,Gaulif Days .,Gaviflux,Correct
+P1046.jpg,nameton,nameton .,Namefon,Potential Dangerous Substitution
+P1049.jpg,Calboral,0 1 National,Calboral,Correct
+P1051.jpg,Dexter,2 Sex #,Dexter,Correct
+P1057.jpg,progest,2 Proset .,proset,Unrecognized / Outside Vocabulary
+P1061.jpg,Asynta,# A system to,Asynte,Unrecognized / Outside Vocabulary
+P1063.jpg,neuroxen,nemoxum .,Neuroxen,Correct
+P1064.jpg,mig,ning,mig,Correct
+P1067.jpg,zithrox,2 . 2 . 2.5throy .,Zibrox,Unrecognized / Outside Vocabulary
+P1068.jpg,m-lucas,and upon,m-lucas,Correct
+P1070.jpg,Fenadin,Fenash .,Fenadin,Correct
+P1073.jpg,Fusid,1 Fusid .,Fusid,Correct
+P1075.jpg,Calboral,calfoon !,Calboral,Correct
+P1077.jpg,methomol,ome . The most,Melhomof,Unrecognized / Outside Vocabulary
+P1078.jpg,Neugalin,xenzo in,Neuroclin,Unrecognized / Outside Vocabulary
+P1080.jpg,Flexi,5 Flexi .,Flexi,Correct
+P1081.jpg,Relentus,2 Relations .,Relenten,Potential Dangerous Substitution
+P1082.jpg,arth,4 April,Arth,Correct
+P1084.jpg,nabumet,nabemet .,Nabumet,Correct
+P1086.jpg,Denixil,Denny's,Denixil,Correct
+P1088.jpg,folive,to live .,Folive,Correct
+P1090.jpg,Zymef,zyme of fro .,Zymeffiro,Unrecognized / Outside Vocabulary
+P1091.jpg,Dexter,2 1 Despite,Dexter,Correct
+P1092.jpg,Escilex,# Es ( rep.,Escilex,Correct
+P1095.jpg,neuroxen,nemoxed .,Neuroxen,Correct
+P1096.jpg,Calboral DX,hallomlox .,Calboral DX,Correct
+P1101.jpg,Cap. Folzin,carp . F018in.,Cap. Folzin,Correct
+P1102.jpg,Calboral,calboxal,calboral,Correct
+P1106.jpg,Zimax,"2.000,",Zimaxo,Unrecognized / Outside Vocabulary
+P1109.jpg,gestrenol,Gespens ),Gestrenol,Correct
+P1110.jpg,Maxrin 0.4,maxrin 0.4 .,Maxrin 0.G,Unrecognized / Outside Vocabulary
+P1112.jpg,Neurolin 50,Neumolin SD,Neurolin 50,Correct
+P1113.jpg,neuroxen,2 Nemoxen .,Neuroxen,Correct
+P1114.jpg,Denixil 0.5,Denix ? 0.5,Denixil 0.5,Correct
+P1115.jpg,Lubilax 24,lubbilux 24,Lubilax 24,Correct

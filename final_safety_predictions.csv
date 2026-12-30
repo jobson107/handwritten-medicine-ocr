@@ -1,0 +1,487 @@
+Images,Text,Predicted,Fine_Tuned_Predicted,Safety_Category,Confidence,Safe_Prediction,Decision
+P0006.jpg,Asynta,A Synta,Asynta,Correct,0.9784910082817078,Asynta,PREDICT
+P0008.jpg,Econate,economic,Econate,Correct,0.806042492389679,Econate,PREDICT
+P0009.jpg,Exeptim,3 Exemptions .,Exephim,Unrecognized / Outside Vocabulary,0.6763437986373901,ABSTAIN,ABSTAIN
+P0013.jpg,T-Cef,T. left .,t-cef,Correct,0.9358395338058472,t-cef,PREDICT
+P0014.jpg,Algin,Algin .,Algin,Correct,0.9958302974700928,Algin,PREDICT
+P0015.jpg,Dexter,Deep-pute .,Dexter,Correct,0.9973508715629578,Dexter,PREDICT
+P0017.jpg,Traxyl 500,"Treasury 1,1500s",iraxyll 500,Unrecognized / Outside Vocabulary,0.841029167175293,iraxyll 500,PREDICT
+P0019.jpg,HPR DS,TI PR DS.,hards,Unrecognized / Outside Vocabulary,0.8862227201461792,hards,PREDICT
+P0021.jpg,Galactorrhea,Gratoet on the A,Calactor,Unrecognized / Outside Vocabulary,0.6925209164619446,ABSTAIN,ABSTAIN
+P0025.jpg,Flamex,""" FI agree x",Flamex,Correct,0.9816085696220398,Flamex,PREDICT
+P0027.jpg,Nimens,Nooming,Neomens,Unrecognized / Outside Vocabulary,0.8497913479804993,Neomens,PREDICT
+P0030.jpg,Sergel,6bengel .,Sergel,Correct,0.8487310409545898,Sergel,PREDICT
+P0031.jpg,Relvis,2 Retris,Relvis,Correct,0.8529810309410095,Relvis,PREDICT
+P0034.jpg,Furocef,Furocef .,Furocef,Correct,0.9746578931808472,Furocef,PREDICT
+P0038.jpg,RML,rpm l.,Racl,Unrecognized / Outside Vocabulary,0.6716793775558472,ABSTAIN,ABSTAIN
+P0042.jpg,Sergel,5B cryd .,Sergid,Unrecognized / Outside Vocabulary,0.8149681091308594,Sergid,PREDICT
+P0045.jpg,Doxycap,DOXYC a p.,Doxycap,Correct,0.9945560693740845,Doxycap,PREDICT
+P0046.jpg,Xpa,0 1 2xp.,XPa,Correct,0.7520011067390442,XPa,PREDICT
+P0048.jpg,Doxycap,2 Dosuy cap,Dorycap,Unrecognized / Outside Vocabulary,0.7880558371543884,Dorycap,PREDICT
+P0051.jpg,Cortan,corran .,Cortan,Correct,0.9976471066474915,Cortan,PREDICT
+P0057.jpg,Sulbactin,subsalin .,sulbolin,Unrecognized / Outside Vocabulary,0.7865505218505859,sulbolin,PREDICT
+P0058.jpg,RUPIN,rupin .,Rupin,Correct,0.8491514325141907,Rupin,PREDICT
+P0061.jpg,Maxpro,naxpro,Naqro,Unrecognized / Outside Vocabulary,0.81494140625,Naqro,PREDICT
+P0064.jpg,Indever 10,indexer 10,Indever 10,Correct,0.9541719555854797,Indever 10,PREDICT
+P0065.jpg,N-MAX 50,new-n-m.m.ack-sub.,N-Max 50,Correct,0.7640951871871948,N-Max 50,PREDICT
+P0066.jpg,Sergel 20,6 See also,Seuclo,Unrecognized / Outside Vocabulary,0.6056381464004517,ABSTAIN,ABSTAIN
+P0068.jpg,Profenid Gel,profend set,Profenord gel,Unrecognized / Outside Vocabulary,0.8458068370819092,Profenord gel,PREDICT
+P0076.jpg,Tenocab,Tenno Cab .,Tenocab,Correct,0.8931026458740234,Tenocab,PREDICT
+P0077.jpg,Bislol 2.5mg,Bicycle style,Bicor Plus,Unrecognized / Outside Vocabulary,0.5865082740783691,ABSTAIN,ABSTAIN
+P0080.jpg,Napadas,x lap Das .,nap das,Unrecognized / Outside Vocabulary,0.8666080236434937,nap das,PREDICT
+P0081.jpg,Voligel,No list .,Volisal,Unrecognized / Outside Vocabulary,0.8093262910842896,Volisal,PREDICT
+P0083.jpg,Radifil,Radifil,raditil,Potential Dangerous Substitution,0.9023036956787109,raditil,PREDICT
+P0086.jpg,Voligel,voligel .,Voligel,Correct,0.9459888339042664,Voligel,PREDICT
+P0088.jpg,Apeelo,A peelo,Apeclo,Potential Dangerous Substitution,0.9993495941162109,Apeclo,PREDICT
+P0089.jpg,myolax,myolax,Myolax,Correct,0.9976798892021179,Myolax,PREDICT
+P0093.jpg,Frulae,Frulce,Frulac,Potential Dangerous Substitution,0.9999064803123474,Frulac,PREDICT
+P0094.jpg,Mixit,might .,Maxit,Unrecognized / Outside Vocabulary,0.8159999251365662,Maxit,PREDICT
+P0099.jpg,Vonocab,VONO cab,vonocab,Correct,0.9883421063423157,vonocab,PREDICT
+P0100.jpg,Etorix,RE torix .,Etorix,Correct,0.9870848059654236,Etorix,PREDICT
+P0101.jpg,Telmacal,Telmaeal .,Telmacal,Correct,0.8998051881790161,Telmacal,PREDICT
+P0102.jpg,Rosu,1 Rosie .,Rosu,Correct,0.9926474094390869,Rosu,PREDICT
+P0105.jpg,Cora DX,Cora DX.,Cora-Dx,Correct,0.8527286648750305,Cora-Dx,PREDICT
+P0106.jpg,Dexnaaf,2 . DeXnaaf,Dexnaaf,Correct,0.8961552977561951,Dexnaaf,PREDICT
+P0108.jpg,Fixocard,Fixboard,Fixocard,Correct,0.9817758798599243,Fixocard,PREDICT
+P0111.jpg,myotax,my otax .,myolax,Potential Dangerous Substitution,0.8223850131034851,myolax,PREDICT
+P0112.jpg,Napronex,Nupsone x,Napronex,Correct,0.9705610275268555,Napronex,PREDICT
+P0114.jpg,Klobid,K lobid,Ktabid,Unrecognized / Outside Vocabulary,0.8352209329605103,Ktabid,PREDICT
+P0115.jpg,Montelon,mantelon .,Montelon,Correct,0.9476858377456665,Montelon,PREDICT
+P0116.jpg,Vonocab,VONO cats .,vonocab,Correct,0.9813806414604187,vonocab,PREDICT
+P0117.jpg,Napa,6 Napa,Napa,Correct,0.9825568199157715,Napa,PREDICT
+P0118.jpg,Esohil,E sohl .,Esotil,Potential Dangerous Substitution,0.9973823428153992,Esotil,PREDICT
+P0120.jpg,Kinate,4 Kinate .,Kinate,Correct,0.9992636442184448,Kinate,PREDICT
+P0123.jpg,Ezylife,Ezy life .,Ezylife,Correct,0.8553833365440369,Ezylife,PREDICT
+P0124.jpg,Anustat ointment,Anustat ofnkment,Aristat ofintment,Unrecognized / Outside Vocabulary,0.8422371745109558,Aristat ofintment,PREDICT
+P0128.jpg,Rupa,rupa .,napa,Potential Dangerous Substitution,0.8496165871620178,napa,PREDICT
+P0129.jpg,Montelon,# more .,Montelm,Potential Dangerous Substitution,0.6635226607322693,ABSTAIN,ABSTAIN
+P0134.jpg,Etorix,Etorin .,Etorix,Correct,0.9233293533325195,Etorix,PREDICT
+P0136.jpg,Renewix-SR,Reservyx -SR.,Reservix-SR,Unrecognized / Outside Vocabulary,0.8640680909156799,Reservix-SR,PREDICT
+P0137.jpg,Nexe,2 Next,Nexe,Correct,0.9738198518753052,Nexe,PREDICT
+P0139.jpg,Scluprud,slupred .,solupred,Potential Dangerous Substitution,0.9941316843032837,solupred,PREDICT
+P0140.jpg,Synogen,strongers .,Synogen,Correct,0.9988952875137329,Synogen,PREDICT
+P0141.jpg,Indever,Index on,indever,Correct,0.8823242783546448,indever,PREDICT
+P0143.jpg,Bilaxe,Bilaxe,bilaxe,Correct,0.9992952346801758,bilaxe,PREDICT
+P0147.jpg,Clavutil,Clavutil,Clavutil,Correct,0.8992508053779602,Clavutil,PREDICT
+P0148.jpg,TRD Couture,TRD Coutine .,trdcontive,Unrecognized / Outside Vocabulary,0.8456228971481323,trdcontive,PREDICT
+P0149.jpg,Merthomol,metanol,metaconol,Unrecognized / Outside Vocabulary,0.800996720790863,metaconol,PREDICT
+P0152.jpg,Tryptin,Tryptin .,tryptin,Correct,0.9248319864273071,tryptin,PREDICT
+P0157.jpg,Trilock 10,Trilock 10,Frilock 10,Unrecognized / Outside Vocabulary,0.9570134878158569,Frilock 10,PREDICT
+P0162.jpg,Limbix,limbix .,limix,Unrecognized / Outside Vocabulary,0.9601198434829712,limix,PREDICT
+P0164.jpg,Zo.mups,zo-meps .,Zo-mups,Correct,0.9926667213439941,Zo-mups,PREDICT
+P0165.jpg,Mervan,merdau .,Merval,Unrecognized / Outside Vocabulary,0.8937088847160339,Merval,PREDICT
+P0167.jpg,Coragen-D,Coralgem- D,Coralget-D,Unrecognized / Outside Vocabulary,0.7835272550582886,Coralget-D,PREDICT
+P0169.jpg,prelics CR,poelico Cr,protein CR,Unrecognized / Outside Vocabulary,0.7997570037841797,protein CR,PREDICT
+P0171.jpg,Trilock 10,Trilock 10,Trilock 10,Correct,0.7436776161193848,Trilock 10,PREDICT
+P0172.jpg,Brezofil,Boezofil,Brazotil,Unrecognized / Outside Vocabulary,0.9064161777496338,Brazotil,PREDICT
+P0174.jpg,Supp. Voltalin,suppu voltaliy .,Supp.Voltalin,Correct,0.5540573596954346,ABSTAIN,ABSTAIN
+P0175.jpg,Elodep 5,Eldoep 5 .,Elodep 5,Correct,0.9981417655944824,Elodep 5,PREDICT
+P0176.jpg,Rifagut,Rifagur,Rifmet,Unrecognized / Outside Vocabulary,0.860101044178009,Rifmet,PREDICT
+P0184.jpg,Nexum Mups 20,Nexe sweeps to,nexe mups 20,Unrecognized / Outside Vocabulary,0.9387724995613098,nexe mups 20,PREDICT
+P0187.jpg,Nexemig,nearing,Neumig,Potential Dangerous Substitution,0.9311804175376892,Neumig,PREDICT
+P0188.jpg,Coragen-D,""" Corrigan - D",Coragen-D,Correct,0.9576258659362793,Coragen-D,PREDICT
+P0189.jpg,Neuroxen,narrowly .,Neuroxen,Correct,0.9854893088340759,Neuroxen,PREDICT
+P0193.jpg,Cildip 5,. C.IIDIP 5,Cildip 5,Correct,0.9015893936157227,Cildip 5,PREDICT
+P0195.jpg,Indever 20,Indonesia 20,Indec 60,Unrecognized / Outside Vocabulary,0.6887161135673523,ABSTAIN,ABSTAIN
+P0196.jpg,Zo.mups 20,zo-oneeps 20,Zo-mups 20,Correct,0.9557133913040161,Zo-mups 20,PREDICT
+P0197.jpg,Mervax,mer Dan .,Merval,Unrecognized / Outside Vocabulary,0.9533363580703735,Merval,PREDICT
+P0200.jpg,Clavutil,C1aureti1,Clavutil,Correct,0.9326942563056946,Clavutil,PREDICT
+P0202.jpg,Brezofil 200,Boezofil 200,Bnezofil 200,Unrecognized / Outside Vocabulary,0.8974562883377075,Bnezofil 200,PREDICT
+P0203.jpg,Beklo,Bekio,Beklo,Correct,0.9937572479248047,Beklo,PREDICT
+P0204.jpg,Rifagut,rifrequent,Rifaget,Unrecognized / Outside Vocabulary,0.8109118342399597,Rifaget,PREDICT
+P0209.jpg,Limtab,Limit to,linatab,Potential Dangerous Substitution,0.9106559753417969,linatab,PREDICT
+P0210.jpg,Nexum Mups 20,areve much,Nexe mups,Potential Dangerous Substitution,0.936311662197113,Nexe mups,PREDICT
+P0211.jpg,Clavutil,Clavutil,clavutil,Correct,0.9297664761543274,clavutil,PREDICT
+P0212.jpg,Zolfin,zo ifin .,Zoltin,Unrecognized / Outside Vocabulary,0.8778365254402161,Zoltin,PREDICT
+P0214.jpg,Zo.mups 20,20.umps .,Zo-mups,Potential Dangerous Substitution,0.9635282158851624,Zo-mups,PREDICT
+P0215.jpg,Neuroxen,avensoxey .,Neuroxen,Correct,0.9972527027130127,Neuroxen,PREDICT
+P0221.jpg,Elodep 5,Eldoge p 5,Elodep 5,Correct,0.9987910985946655,Elodep 5,PREDICT
+P0222.jpg,Itokine,I to mine .,Itokine,Correct,0.9071359634399414,Itokine,PREDICT
+P0224.jpg,Rivotril,Rivoril,Rivotril,Correct,0.9064590334892273,Rivotril,PREDICT
+P0225.jpg,Duoblock,D U. U.O. Block,Dueblock,Unrecognized / Outside Vocabulary,0.9381957650184631,Dueblock,PREDICT
+P0228.jpg,Itokine,Stoking,Itokine,Correct,0.9775270819664001,Itokine,PREDICT
+P0230.jpg,Zo.mups 20,zo-songsboro,Zo-meprazole,Unrecognized / Outside Vocabulary,0.9699094891548157,Zo-meprazole,PREDICT
+P0231.jpg,Atoz premium,Atoz preuning,Atorpremig,Unrecognized / Outside Vocabulary,0.5916374921798706,ABSTAIN,ABSTAIN
+P0233.jpg,TRD Coutine,TRD Coutine,trdcontive,Unrecognized / Outside Vocabulary,0.5760505199432373,ABSTAIN,ABSTAIN
+P0234.jpg,Beklo,Bekio,Beklo,Correct,0.9739490747451782,Beklo,PREDICT
+P0236.jpg,Zo.mups 20,20-meapro 20,Zo-Meprazole,Unrecognized / Outside Vocabulary,0.878113865852356,Zo-Meprazole,PREDICT
+P0239.jpg,Zolfin,zoi ju,Zoltin,Unrecognized / Outside Vocabulary,0.9501830339431763,Zoltin,PREDICT
+P0240.jpg,Coralgue D,cotalgem-D,Coragen-D,Potential Dangerous Substitution,0.9092717170715332,Coragen-D,PREDICT
+P0241.jpg,Trilock 10,Trilock 10,Trilock 10,Correct,0.8003953695297241,Trilock 10,PREDICT
+P0246.jpg,Ambrox,Ambrox,ambrox,Correct,0.9719799757003784,ambrox,PREDICT
+P0248.jpg,Texit,tex it .,texit,Correct,0.9971269965171814,texit,PREDICT
+P0249.jpg,Esomand,Economy,esonax,Unrecognized / Outside Vocabulary,0.9158543348312378,esonax,PREDICT
+P0250.jpg,Rolac,Rolee,Rolac,Correct,0.8961629867553711,Rolac,PREDICT
+P0251.jpg,Max dol,plexo doP,maxdol,Correct,0.9939432144165039,maxdol,PREDICT
+P0252.jpg,Bromen,Beo men .,blomen,Potential Dangerous Substitution,0.9320465326309204,blomen,PREDICT
+P0254.jpg,Macrobac,Mackobae,mecoroloxone,Unrecognized / Outside Vocabulary,0.7017970085144043,mecoroloxone,PREDICT
+P0256.jpg,clavutil,clavinti I,Clavutil,Correct,0.9290216565132141,Clavutil,PREDICT
+P0259.jpg,Lestarin,1 2 Lesteron .,histacin,Potential Dangerous Substitution,0.7987780570983887,histacin,PREDICT
+P0260.jpg,clavutil,ceavutil,Clavutil,Correct,0.9613617062568665,Clavutil,PREDICT
+P0261.jpg,Esmax,Esson and,espral,Unrecognized / Outside Vocabulary,0.8585433959960938,espral,PREDICT
+P0273.jpg,Monfast,MON FAST,monfast,Correct,0.9983665943145752,monfast,PREDICT
+P0274.jpg,Neopenem,Neopenern,Neopexem,Unrecognized / Outside Vocabulary,0.7578502893447876,Neopexem,PREDICT
+P0275.jpg,Dexter,dex the,dextal,Unrecognized / Outside Vocabulary,0.9592178463935852,dextal,PREDICT
+P0276.jpg,Emprelina,Empelin a,Emplina,Unrecognized / Outside Vocabulary,0.6698517203330994,ABSTAIN,ABSTAIN
+P0277.jpg,Maxsulin,mexulin .,Maxulin,Unrecognized / Outside Vocabulary,0.7795007228851318,Maxulin,PREDICT
+P0279.jpg,Clonapex,ctonage .,clonapex,Correct,0.9958435893058777,clonapex,PREDICT
+P0284.jpg,Torax,To re exc.,torax,Correct,0.9993220567703247,torax,PREDICT
+P0289.jpg,Rafino Forte,Ratino ) Forte,Ratinol Forte,Potential Dangerous Substitution,0.9842832088470459,Ratinol Forte,PREDICT
+P0291.jpg,BONID,( 3. 3. 3. 3.,Bovid,Unrecognized / Outside Vocabulary,0.7902536988258362,Bovid,PREDICT
+P0294.jpg,Nexum Mups 20,there are villages .,nexe mups,Potential Dangerous Substitution,0.8759646415710449,nexe mups,PREDICT
+P0297.jpg,Nexe,nex-,nexe,Correct,0.9941468238830566,nexe,PREDICT
+P0298.jpg,Alc,AL C,alc,Correct,0.9461458921432495,alc,PREDICT
+P0306.jpg,Alcet,A1cet .,Alcet,Correct,0.9596884846687317,Alcet,PREDICT
+P0309.jpg,Abicon,African,abicon,Correct,0.9864387512207031,abicon,PREDICT
+P0311.jpg,Kindial-D,kindful ID,Kindil-D,Unrecognized / Outside Vocabulary,0.8880196213722229,Kindil-D,PREDICT
+P0312.jpg,Hemofir FZ,Hemsfir FZ,Hemofwz,Unrecognized / Outside Vocabulary,0.7320796847343445,Hemofwz,PREDICT
+P0313.jpg,Brodin,Bresden .,Brodin,Correct,0.8434238433837891,Brodin,PREDICT
+P0315.jpg,Feup,Femp,Fsupp,Unrecognized / Outside Vocabulary,0.7554054260253906,Fsupp,PREDICT
+P0318.jpg,Bilaxe,Bilaxe,bilaxe,Correct,0.9978300333023071,bilaxe,PREDICT
+P0320.jpg,Vonocab,Vonocah .,vonocab,Correct,0.9465866088867188,vonocab,PREDICT
+P0321.jpg,Itogut,I to quit,Itigut,Unrecognized / Outside Vocabulary,0.8196760416030884,Itigut,PREDICT
+P0324.jpg,Ezytake,Ezytake,eeftat,Unrecognized / Outside Vocabulary,0.6402642726898193,ABSTAIN,ABSTAIN
+P0325.jpg,Bilaxe,Biloxe .,bilaxe,Correct,0.9992396235466003,bilaxe,PREDICT
+P0327.jpg,Vonocab,Vonocab .,vonocab,Correct,0.9951678514480591,vonocab,PREDICT
+P0329.jpg,Gintabac,Centabae,Gintabac,Correct,0.8758178949356079,Gintabac,PREDICT
+P0332.jpg,mixit,mixit .,mixit,Correct,0.7394838333129883,mixit,PREDICT
+P0337.jpg,Esohil,E sohl .,Esotil,Potential Dangerous Substitution,0.995815098285675,Esotil,PREDICT
+P0339.jpg,Ruchigold,Ruehigold,Ruchigold,Correct,0.987413763999939,Ruchigold,PREDICT
+P0340.jpg,Ciponaal,Cipronarf .,Cipronacef,Unrecognized / Outside Vocabulary,0.7396239042282104,Cipronacef,PREDICT
+P0342.jpg,Vonocab,vonocab .,vonocab,Correct,0.9936439394950867,vonocab,PREDICT
+P0344.jpg,Montelon,montelon .,Montelon,Correct,0.9315721392631531,Montelon,PREDICT
+P0345.jpg,Napa,nopa,napa,Correct,0.8934298753738403,napa,PREDICT
+P0346.jpg,Neopem,Neapem .,Neopenem,Unrecognized / Outside Vocabulary,0.9627171754837036,Neopenem,PREDICT
+P0347.jpg,Napxon,Nopxon .,Napxon,Correct,0.9408714175224304,Napxon,PREDICT
+P0352.jpg,Alben,Alben,Alben,Correct,0.8974663019180298,Alben,PREDICT
+P0353.jpg,Bilaxe,Bilaxe,bilaxe,Correct,0.9993211030960083,bilaxe,PREDICT
+P0354.jpg,Vonocab,Vomo cab .,vonocab,Correct,0.8908624649047852,vonocab,PREDICT
+P0356.jpg,Texit,Text,texit,Correct,0.9925119876861572,texit,PREDICT
+P0357.jpg,Katomor,Ketoman .,Ketomor,Unrecognized / Outside Vocabulary,0.9333081245422363,Ketomor,PREDICT
+P0364.jpg,Avolac,A volac.,Avolac,Correct,0.9991036653518677,Avolac,PREDICT
+P0365.jpg,Viodin solution,woodin solitary,Vrodan Soluhm,Unrecognized / Outside Vocabulary,0.5765226483345032,ABSTAIN,ABSTAIN
+P0368.jpg,Flamex,Florence .,Flamex,Correct,0.9904655814170837,Flamex,PREDICT
+P0372.jpg,Telmacal,Telmacal,telmacal,Correct,0.923560619354248,telmacal,PREDICT
+P0376.jpg,Dexnaaf,dexnaaf,Dexnaaf,Correct,0.9695172309875488,Dexnaaf,PREDICT
+P0377.jpg,Radifil,Radiifi I,raditil,Potential Dangerous Substitution,0.9811472296714783,raditil,PREDICT
+P0379.jpg,Myolax,myolax,Myolax,Correct,0.9825817346572876,Myolax,PREDICT
+P0384.jpg,Bilaxe,Bilaxe,bilaxe,Correct,0.9987703561782837,bilaxe,PREDICT
+P0388.jpg,Apeclo,A pecko,Apeclo,Correct,0.9966812133789062,Apeclo,PREDICT
+P0394.jpg,Prestel,Prestel,prestel,Correct,0.9304506182670593,prestel,PREDICT
+P0396.jpg,Ecosprin,Ecosprin .,ecosprin,Correct,0.9450035095214844,ecosprin,PREDICT
+P0397.jpg,Mixit,mixit .,mit,Unrecognized / Outside Vocabulary,0.7637370824813843,mit,PREDICT
+P0399.jpg,Dexnaaf,dexnaaf,Dexnaaf,Correct,0.8175473213195801,Dexnaaf,PREDICT
+P0400.jpg,Tojenta,Tojenta,tajenta,Potential Dangerous Substitution,0.9828855395317078,tajenta,PREDICT
+P0405.jpg,Bilaxe,Bilaxe,bilaxe,Correct,0.9991518259048462,bilaxe,PREDICT
+P0411.jpg,Apeclo,A peelo,Apeclo,Correct,0.9991590976715088,Apeclo,PREDICT
+P0413.jpg,Prestel,Prustel,protein,Potential Dangerous Substitution,0.851207971572876,protein,PREDICT
+P0414.jpg,Gestirenol,chestremol,Gestrenol,Potential Dangerous Substitution,0.9922324419021606,Gestrenol,PREDICT
+P0415.jpg,Coraleal,Coraleal,coralcal,Potential Dangerous Substitution,0.9134010672569275,coralcal,PREDICT
+P0416.jpg,Orofer,0rofer .,orofer,Correct,0.8755270838737488,orofer,PREDICT
+P0418.jpg,Xyflo,XYP.10,Xyflo,Correct,0.8696420788764954,Xyflo,PREDICT
+P0419.jpg,Bilaxe,Bilaxe,bilaxe,Correct,0.9986906051635742,bilaxe,PREDICT
+P0422.jpg,Tryptin,Trophy .,tryptin,Correct,0.9481822848320007,tryptin,PREDICT
+P0426.jpg,Clavutil,Clavutil,clavutil,Correct,0.9351793527603149,clavutil,PREDICT
+P0427.jpg,Bilau,Bilau,Bilau,Correct,0.9487801790237427,Bilau,PREDICT
+P0428.jpg,Trilock,To Block,trilock,Correct,0.9077007174491882,trilock,PREDICT
+P0435.jpg,Levox,Levox,levox,Correct,0.9337724447250366,levox,PREDICT
+P0438.jpg,Brezofil,8 Brezofil,Brazofil,Unrecognized / Outside Vocabulary,0.8685275912284851,Brazofil,PREDICT
+P0439.jpg,Ambrox,arnbox,ambrox,Correct,0.9859935641288757,ambrox,PREDICT
+P0441.jpg,Nexe,nex-,Nexe,Correct,0.9829151630401611,Nexe,PREDICT
+P0443.jpg,Itokine,Itoicing,itokine,Correct,0.8933963775634766,itokine,PREDICT
+P0444.jpg,Nexe mups,6 Nexte maps,Nexeups,Unrecognized / Outside Vocabulary,0.9151543974876404,Nexeups,PREDICT
+P0446.jpg,Bilaxe,Bil axe,bilaxe,Correct,0.9976416826248169,bilaxe,PREDICT
+P0447.jpg,pantonix,paratoxix,pastorix,Unrecognized / Outside Vocabulary,0.7411985397338867,pastorix,PREDICT
+P0451.jpg,melpred,melpeded,Melpred,Correct,0.9911072254180908,Melpred,PREDICT
+P0453.jpg,Apeelo,A peelo,Apeclo,Potential Dangerous Substitution,0.9981225728988647,Apeclo,PREDICT
+P0454.jpg,Telmidip,Telmicip,telmidip,Correct,0.9077959060668945,telmidip,PREDICT
+P0457.jpg,Napa,nap a,napa,Correct,0.9507256746292114,napa,PREDICT
+P0458.jpg,xyflo,By flo,Syflo,Unrecognized / Outside Vocabulary,0.7442678213119507,Syflo,PREDICT
+P0459.jpg,Tuspel,Tuspel,Tuspel,Correct,0.8987655639648438,Tuspel,PREDICT
+P0463.jpg,Nexe,n exc.,nexe,Correct,0.9645182490348816,nexe,PREDICT
+P0465.jpg,Telmiva,Tellmi ya,Telmiva,Correct,0.9339712262153625,Telmiva,PREDICT
+P0468.jpg,Combicid,COM 3rd,Combred,Unrecognized / Outside Vocabulary,0.8925278186798096,Combred,PREDICT
+P0470.jpg,Itokine,Itoicine,Itolcine,Unrecognized / Outside Vocabulary,0.7442787885665894,Itolcine,PREDICT
+P0471.jpg,Tryptin,Trypty .,Tryptin,Correct,0.8773934245109558,Tryptin,PREDICT
+P0472.jpg,Nexe mups,nexe snups .,nexe mups,Correct,0.9654865264892578,nexe mups,PREDICT
+P0474.jpg,Inderal,indexals,indever,Potential Dangerous Substitution,0.7553048133850098,indever,PREDICT
+P0475.jpg,Coralcal,Coxaca I,coral cal,Correct,0.9319826364517212,coral cal,PREDICT
+P0477.jpg,Vonocab,6 VONS acts,Vonocab,Correct,0.9011637568473816,Vonocab,PREDICT
+P0479.jpg,Rhinomist,rhinomist .,Rlinemist,Unrecognized / Outside Vocabulary,0.7587644457817078,Rlinemist,PREDICT
+P0482.jpg,Vonocab,vonoe ab,vonocab,Correct,0.9943733215332031,vonocab,PREDICT
+P0484.jpg,Radifil,raditil,raditil,Potential Dangerous Substitution,0.9969019293785095,raditil,PREDICT
+P0485.jpg,Ralee,Rude,Ralee,Correct,0.8367878794670105,Ralee,PREDICT
+P0487.jpg,Rofixim,Rofixim .,Rofixim,Correct,0.9937100410461426,Rofixim,PREDICT
+P0490.jpg,kinate,kinate,Kinate,Correct,0.9962027072906494,Kinate,PREDICT
+P0492.jpg,ucrafate,U. Crofate .,ucefast,Unrecognized / Outside Vocabulary,0.5205016136169434,ABSTAIN,ABSTAIN
+P0494.jpg,Duracef,durance .,Duracef,Correct,0.9809490442276001,Duracef,PREDICT
+P0498.jpg,Napa,napa,Napa,Correct,0.8857748508453369,Napa,PREDICT
+P0503.jpg,Nexe mups,Nexemups,nexe mups,Correct,0.981529951095581,nexe mups,PREDICT
+P0504.jpg,Algin,Algin .,Algin,Correct,0.9998455047607422,Algin,PREDICT
+P0506.jpg,Kinate,Kinute,Kinate,Correct,0.9983665347099304,Kinate,PREDICT
+P0507.jpg,Amilin,A milin .,amilin,Correct,0.9042245149612427,amilin,PREDICT
+P0511.jpg,Fylox,FYI ox,Fylox,Correct,0.9888342022895813,Fylox,PREDICT
+P0518.jpg,Normens,Normens .,normens,Correct,0.8832752704620361,normens,PREDICT
+P0520.jpg,Vonocab,Vonocab,vonocab,Correct,0.9891371130943298,vonocab,PREDICT
+P0523.jpg,hemofix,Hemofiz,Hauofz,Unrecognized / Outside Vocabulary,0.9073185324668884,Hauofz,PREDICT
+P0524.jpg,kindical D,kindical ID .,Kindral-D,Unrecognized / Outside Vocabulary,0.901385486125946,Kindral-D,PREDICT
+P0525.jpg,Gestrenol,chestremol,Gestrenol,Correct,0.9933608770370483,Gestrenol,PREDICT
+P0526.jpg,Feup,Femp,fesp,Unrecognized / Outside Vocabulary,0.7168256640434265,fesp,PREDICT
+P0527.jpg,Cidex,cider .,cidex,Correct,0.9041200876235962,cidex,PREDICT
+P0532.jpg,Adovas,A dovas .,Adovas,Correct,0.7904953360557556,Adovas,PREDICT
+P0535.jpg,Nexe,nixon .,nexe,Correct,0.9875153303146362,nexe,PREDICT
+P0541.jpg,Texit,TEX it,texit,Correct,0.9991718530654907,texit,PREDICT
+P0544.jpg,Seko,Se Ko,sclo,Unrecognized / Outside Vocabulary,0.8375164270401001,sclo,PREDICT
+P0546.jpg,Esonix,Fromix,fimix,Potential Dangerous Substitution,0.7543379664421082,fimix,PREDICT
+P0547.jpg,K-flam,K- Flam,K-flam,Correct,0.9095055460929871,K-flam,PREDICT
+P0548.jpg,herpex,"Chan"" plx .",Gaupex,Unrecognized / Outside Vocabulary,0.8179544806480408,Gaupex,PREDICT
+P0549.jpg,Indo,In do,indo,Correct,0.9740524291992188,indo,PREDICT
+P0551.jpg,Seko,5c.feo,Seko,Correct,0.7101459503173828,Seko,PREDICT
+P0552.jpg,Seko,3 2/ 3,Seko,Correct,0.9279043078422546,Seko,PREDICT
+P0554.jpg,Nexe,newcome .,nexe,Correct,0.9893114566802979,nexe,PREDICT
+P0555.jpg,Seko,5 eko,Seko,Correct,0.9092947244644165,Seko,PREDICT
+P0556.jpg,Indo,Tsu do,Indo,Correct,0.8469977378845215,Indo,PREDICT
+P0558.jpg,Arlin,Arlin .,Arlin,Correct,0.9987725019454956,Arlin,PREDICT
+P0559.jpg,Ceevit,Coeirit,Ceevit,Correct,0.944462776184082,Ceevit,PREDICT
+P0561.jpg,Bilaxe,Bilaxe,bilaxe,Correct,0.9986520409584045,bilaxe,PREDICT
+P0562.jpg,Ezytake,Ezy take,extalac,Unrecognized / Outside Vocabulary,0.6948555707931519,ABSTAIN,ABSTAIN
+P0564.jpg,Anustat,Anustat,anistat,Unrecognized / Outside Vocabulary,0.9525551795959473,anistat,PREDICT
+P0568.jpg,Dextac,Dextal,Dexter,Potential Dangerous Substitution,0.8947732448577881,Dexter,PREDICT
+P0569.jpg,Flexi,Plexi,Flexi,Correct,0.9566416144371033,Flexi,PREDICT
+P0570.jpg,Beklo,Bek lo,Beklo,Correct,0.9786457419395447,Beklo,PREDICT
+P0571.jpg,Xiva,Xivo,Xiva,Correct,0.9888478517532349,Xiva,PREDICT
+P0572.jpg,Xyflo,2XY. photo .,Xyflo,Correct,0.891148567199707,Xyflo,PREDICT
+P0573.jpg,Bilaxe,Bilaxe,bilaxe,Correct,0.9991881251335144,bilaxe,PREDICT
+P0575.jpg,Frenxit,Frenxit,Frenxit,Correct,0.9483270049095154,Frenxit,PREDICT
+P0579.jpg,Nexe,n.n.exe,nexe,Correct,0.9836640954017639,nexe,PREDICT
+P0580.jpg,HPR DS,H.P.R-DS,hpr-Ds,Correct,0.9487704634666443,hpr-Ds,PREDICT
+P0582.jpg,Telmacal,Telmacal,telmacal,Correct,0.9461416602134705,telmacal,PREDICT
+P0584.jpg,Diaryl,Diary I,diet,Potential Dangerous Substitution,0.9424034357070923,diet,PREDICT
+P0586.jpg,Dexnaaf,DEXSAAF,Dexnaof,Potential Dangerous Substitution,0.8769516348838806,Dexnaof,PREDICT
+P0589.jpg,Delanix,Delanix,delanix,Correct,0.8959264755249023,delanix,PREDICT
+P0590.jpg,Torax,Toxa x,torax,Correct,0.9993882179260254,torax,PREDICT
+P0596.jpg,Telmivas,Tellini vows,Telmivas,Correct,0.9676143527030945,Telmivas,PREDICT
+P0598.jpg,fusid,Fusid,Fusid,Correct,0.9701563119888306,Fusid,PREDICT
+P0599.jpg,Anfree,Alfre,Amfree,Unrecognized / Outside Vocabulary,0.793411374092102,Amfree,PREDICT
+P0602.jpg,escilex,E SLI up 5,Escilex 5,Potential Dangerous Substitution,0.9989421367645264,Escilex 5,PREDICT
+P0603.jpg,Estes 300,. Estes 3.30,Estes 30,Unrecognized / Outside Vocabulary,0.9332453608512878,Estes 30,PREDICT
+P0604.jpg,Lubilax,ubsilax .,Lubilax,Correct,0.9877607822418213,Lubilax,PREDICT
+P0606.jpg,Zimax,2 Library .,Zimax,Correct,0.9041076898574829,Zimax,PREDICT
+P0608.jpg,Xinc,""" Xtne",xinc,Correct,0.9831576943397522,xinc,PREDICT
+P0614.jpg,Bilan,Brian,Bilan,Correct,0.9980942010879517,Bilan,PREDICT
+P0615.jpg,Dexter,2 Deutsche .,Dexter,Correct,0.9997715950012207,Dexter,PREDICT
+P0616.jpg,Deflacort,2 Deptans .,Deflacort,Correct,0.9646019339561462,Deflacort,PREDICT
+P0619.jpg,DON A,""" Diploma .",Don A,Correct,0.9967367649078369,Don A,PREDICT
+P0625.jpg,Dexter,2 Dexts .,Dexter,Correct,0.9985936880111694,Dexter,PREDICT
+P0627.jpg,Xyril,2 years of,xyril,Correct,0.9784256219863892,xyril,PREDICT
+P0629.jpg,Bilan,2 Asilan .,Bilan,Correct,0.9776743650436401,Bilan,PREDICT
+P0632.jpg,Deflacort,DeBlans,Deflacort,Correct,0.9761241674423218,Deflacort,PREDICT
+P0640.jpg,Dexter,2 Dexter .,Dexter,Correct,0.9998360872268677,Dexter,PREDICT
+P0641.jpg,Emlidus,6 Emili des,Emlidus,Correct,0.9980812072753906,Emlidus,PREDICT
+P0642.jpg,lanolin,1 Vermolin .,Neurolin,Potential Dangerous Substitution,0.9999513626098633,Neurolin,PREDICT
+P0646.jpg,norium,1 Novius .,Norium,Correct,0.9964635372161865,Norium,PREDICT
+P0648.jpg,voligel,voliget .,Voligel,Correct,0.8682435750961304,Voligel,PREDICT
+P0650.jpg,Combicid,Centrified .,Combicid,Correct,0.9976059794425964,Combicid,PREDICT
+P0652.jpg,Neuroxen,neppoxers .,Neuroxen,Correct,0.9322983622550964,Neuroxen,PREDICT
+P0655.jpg,m-lucas 10,m-lucenzo,m-lucas 10,Correct,0.9997518062591553,m-lucas 10,PREDICT
+P0658.jpg,Dexter,2 1 1 1 1 2,Dexter,Correct,0.9999397993087769,Dexter,PREDICT
+P0660.jpg,Gefapix,2 1 Geography .,Cifapix,Unrecognized / Outside Vocabulary,0.8320714831352234,Cifapix,PREDICT
+P0662.jpg,fexo,4 Ferro,Fexo,Correct,0.9947094321250916,Fexo,PREDICT
+P0666.jpg,Neuroxen,Nemoxen .,Neuroxen,Correct,0.9999445676803589,Neuroxen,PREDICT
+P0667.jpg,radiflex,radship .,Radiflex,Correct,0.9975762367248535,Radiflex,PREDICT
+P0670.jpg,Denixil,Denixil,Denixil,Correct,0.9991488456726074,Denixil,PREDICT
+P0671.jpg,moxilin,amnoxilin .,Maxilin,Unrecognized / Outside Vocabulary,0.8763724565505981,Maxilin,PREDICT
+P0673.jpg,Fenadin,Fenadin .,Fenadin,Correct,0.9988048672676086,Fenadin,PREDICT
+P0675.jpg,Dexter,2 Depute-,Dexter,Correct,0.9987874031066895,Dexter,PREDICT
+P0679.jpg,Neuroxen,numerous .,Neuroxen,Correct,0.999957263469696,Neuroxen,PREDICT
+P0680.jpg,Asynta,A Symta,Asynta,Correct,0.9885154962539673,Asynta,PREDICT
+P0681.jpg,Dexter,2 Dexter .,Dexter,Correct,0.9999182224273682,Dexter,PREDICT
+P0683.jpg,bed,bed,bed,Correct,0.9580623507499695,bed,PREDICT
+P0685.jpg,B. 50 forte,B. sofoske .,B. 50furte,Unrecognized / Outside Vocabulary,0.7672112584114075,B. 50furte,PREDICT
+P0689.jpg,Toramax,1 Toramex .,Toramex,Potential Dangerous Substitution,0.9981458783149719,Toramex,PREDICT
+P0691.jpg,arth,6 April,Arth,Correct,0.9975676536560059,Arth,PREDICT
+P0693.jpg,Calbon,0 Carbon ),Calboral,Potential Dangerous Substitution,0.9963661432266235,Calboral,PREDICT
+P0695.jpg,Flamfix,2 Flembix .,Flemfix,Unrecognized / Outside Vocabulary,0.7649509906768799,Flemfix,PREDICT
+P0697.jpg,Neuroxen,1 1 Numerous,Neuroxen,Correct,0.9998205900192261,Neuroxen,PREDICT
+P0699.jpg,m-lucas,# ss. In cas .,m-lucas,Correct,0.9985172152519226,m-lucas,PREDICT
+P0702.jpg,Xyril,1 XXVI,xyril,Correct,0.9680095911026001,xyril,PREDICT
+P0704.jpg,Dexter,2 Deputy .,Dexter,Correct,0.9999513626098633,Dexter,PREDICT
+P0709.jpg,Escilex,6 E suilex,Escilex,Correct,0.9999255537986755,Escilex,PREDICT
+P0710.jpg,vigorex,vi agree,vigorex,Correct,0.9944723844528198,vigorex,PREDICT
+P0712.jpg,E-vit,E-e-n.f.,E-vit,Correct,0.999525249004364,E-vit,PREDICT
+P0719.jpg,Alfane,1 . 1/1-frame .,Alfane,Correct,0.9779067039489746,Alfane,PREDICT
+P0726.jpg,Care,cave .,Cane,Unrecognized / Outside Vocabulary,0.8417555093765259,Cane,PREDICT
+P0730.jpg,Gintex,6th century .,Gintex,Correct,0.9936830401420593,Gintex,PREDICT
+P0733.jpg,clacef,clicle of,clacef,Correct,0.9107158780097961,clacef,PREDICT
+P0736.jpg,Deflacort,2 Deshas,Deflacort,Correct,0.9974945783615112,Deflacort,PREDICT
+P0739.jpg,denixil,2 1 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2,Denixil,Correct,0.9960684776306152,Denixil,PREDICT
+P0740.jpg,folzin,POL 2 in,Polzin,Unrecognized / Outside Vocabulary,0.8739911913871765,Polzin,PREDICT
+P0741.jpg,Calboral,calboreal,calboral,Correct,0.9636859893798828,calboral,PREDICT
+P0742.jpg,esprazo,12 References,Esprazo,Correct,0.9964701533317566,Esprazo,PREDICT
+P0744.jpg,acliz plus,selflies,Gcliz- plus,Unrecognized / Outside Vocabulary,0.755851686000824,Gcliz- plus,PREDICT
+P0745.jpg,geolan,4 errors .,Gesfon,Unrecognized / Outside Vocabulary,0.8943796157836914,Gesfon,PREDICT
+P0746.jpg,naprox,""" Neaprox",Naprox,Correct,0.9977806806564331,Naprox,PREDICT
+P0749.jpg,Zimax,""" 21"" max",Zimax,Correct,0.9535307288169861,Zimax,PREDICT
+P0751.jpg,Neuro B,Nenzo B,Neuro-B,Correct,0.999884307384491,Neuro-B,PREDICT
+P0752.jpg,Calboral,calliboreal,calboral,Correct,0.9237920641899109,calboral,PREDICT
+P0753.jpg,Amitip,Anni hip,Amitip,Correct,0.9793140292167664,Amitip,PREDICT
+P0754.jpg,Calboral,cellovel .,calboral,Correct,0.9408102035522461,calboral,PREDICT
+P0755.jpg,folzin,1012 in.,Folzin,Correct,0.9997610449790955,Folzin,PREDICT
+P0756.jpg,Esprazo,bes psalzo,Esprazo,Correct,0.9996474981307983,Esprazo,PREDICT
+P0759.jpg,Geolan,gismos,Gesfon,Unrecognized / Outside Vocabulary,0.9654893279075623,Gesfon,PREDICT
+P0764.jpg,Napa,NCAP a,Napa,Correct,0.9657405614852905,Napa,PREDICT
+P0770.jpg,Neuro B,Neuro B,Neuro-B,Correct,0.9998530149459839,Neuro-B,PREDICT
+P0771.jpg,Napa,napa,Napa,Correct,0.9108728170394897,Napa,PREDICT
+P0774.jpg,Allygest,AILY year .,Allygest,Correct,0.7991547584533691,Allygest,PREDICT
+P0775.jpg,Naprosyn,naprosy n,Naprosyn,Correct,0.814349353313446,Naprosyn,PREDICT
+P0777.jpg,Dekalin,""" DeKalin-",Dekalin,Correct,0.9555084109306335,Dekalin,PREDICT
+P0779.jpg,Neuro,""" New 80 .",Neuro,Correct,0.9976264238357544,Neuro,PREDICT
+P0780.jpg,Calboral,calbertal .,calboral,Correct,0.9261749386787415,calboral,PREDICT
+P0781.jpg,Flugal,frugal .,Flugal,Correct,0.9997012615203857,Flugal,PREDICT
+P0783.jpg,A-fun,A.A.FUN,A-fun,Correct,0.9377662539482117,A-fun,PREDICT
+P0784.jpg,Epitra,& Petru,epitra,Correct,0.8999735713005066,epitra,PREDICT
+P0786.jpg,calboral,0albosal,calboral,Correct,0.9487062692642212,calboral,PREDICT
+P0787.jpg,Folzin,Pol 2 in.,Folzin,Correct,0.9993072748184204,Folzin,PREDICT
+P0790.jpg,Neuro,Newro,Neuro,Correct,0.999830424785614,Neuro,PREDICT
+P0793.jpg,Nexum Mups,Vexumumps,Nexum Mups,Correct,0.9873025417327881,Nexum Mups,PREDICT
+P0797.jpg,Geolan,Gears's,Geoton,Potential Dangerous Substitution,0.8755394220352173,Geoton,PREDICT
+P0803.jpg,Esprazo,B spruzo,Esprazo,Correct,0.9998106956481934,Esprazo,PREDICT
+P0804.jpg,Neuro,neurs,Neuro,Correct,0.9992499947547913,Neuro,PREDICT
+P0807.jpg,epitra,6 Peinsa,epitora,Unrecognized / Outside Vocabulary,0.9136090278625488,epitora,PREDICT
+P0809.jpg,Calboral,calboscil .,calboral,Correct,0.954829216003418,calboral,PREDICT
+P0814.jpg,Microgest,"Microsoft ,",Microgest,Correct,0.9831671714782715,Microgest,PREDICT
+P0816.jpg,Calboral,eal bosal,calboral,Correct,0.9903155565261841,calboral,PREDICT
+P0817.jpg,Folzin,folvin .,Folzin,Correct,0.9993540048599243,Folzin,PREDICT
+P0819.jpg,viset,visier .,viset,Correct,0.9029670357704163,viset,PREDICT
+P0825.jpg,Neuro,new ro .,Neuro,Correct,0.9998310804367065,Neuro,PREDICT
+P0827.jpg,Naprox,NAP ROX,Naprox,Correct,0.9990347027778625,Naprox,PREDICT
+P0829.jpg,Lecor,Le Coix,Lecor,Correct,0.885262668132782,Lecor,PREDICT
+P0830.jpg,Amitip,Aoni H.P.,Amitip,Correct,0.9998411536216736,Amitip,PREDICT
+P0832.jpg,Folzin,folain .,Folzin,Correct,0.9996361136436462,Folzin,PREDICT
+P0837.jpg,geolan,6 Geasons .,Geston,Potential Dangerous Substitution,0.9793428778648376,Geston,PREDICT
+P0838.jpg,Fenix-v,Fesix-v.,Fenix-V,Correct,0.9991693496704102,Fenix-V,PREDICT
+P0840.jpg,Nexum,vexum .,Nexum,Correct,0.9995080232620239,Nexum,PREDICT
+P0841.jpg,Neuro,1 News .,Neuro,Correct,0.9998441934585571,Neuro,PREDICT
+P0842.jpg,Combicid,combileid,Combicid,Correct,0.9961358904838562,Combicid,PREDICT
+P0846.jpg,demelon,Demolo I,Desolon,Potential Dangerous Substitution,0.9980486631393433,Desolon,PREDICT
+P0847.jpg,Nexum,Nexum .,Nexum,Correct,0.9996072053909302,Nexum,PREDICT
+P0849.jpg,Dekalin,Dekalin .,Dekalin,Correct,0.9698333144187927,Dekalin,PREDICT
+P0855.jpg,Folzin,F 6/2 in.,Folzin,Correct,0.9996881484985352,Folzin,PREDICT
+P0856.jpg,Esprazo,Espsato,Esprazo,Correct,0.9994515776634216,Esprazo,PREDICT
+P0857.jpg,Algin,Alge's,Algin,Correct,0.9996779561042786,Algin,PREDICT
+P0861.jpg,Calboral,call school .,Calboral,Correct,0.9310758709907532,Calboral,PREDICT
+P0862.jpg,Folzin,folvin-,Folzin,Correct,0.9993571639060974,Folzin,PREDICT
+P0863.jpg,Nexum,NERum .,Nexum,Correct,0.9991175532341003,Nexum,PREDICT
+P0865.jpg,zimax,minax .,Zimax,Correct,0.9115616083145142,Zimax,PREDICT
+P0867.jpg,Neuro,1veuro .,Neuro,Correct,0.999887228012085,Neuro,PREDICT
+P0870.jpg,Dekalin,2 Dekeelin .,Dekalin,Correct,0.9377853274345398,Dekalin,PREDICT
+P0871.jpg,Naprox,NAP BOX,Naprox,Correct,0.9988842010498047,Naprox,PREDICT
+P0874.jpg,Neuro,Never,Neuro,Correct,0.9999313354492188,Neuro,PREDICT
+P0875.jpg,Calboral,callboard,calboral,Correct,0.9955331683158875,calboral,PREDICT
+P0876.jpg,Amitip,Agnitip .,Amitip,Correct,0.9995797276496887,Amitip,PREDICT
+P0882.jpg,zimax,zimax,Zimax,Correct,0.9044305682182312,Zimax,PREDICT
+P0884.jpg,Gestrenol,Germany,Gesfrenol,Unrecognized / Outside Vocabulary,0.9334259629249573,Gesfrenol,PREDICT
+P0887.jpg,Naprox,naprox .,Naprox,Correct,0.9979546070098877,Naprox,PREDICT
+P0892.jpg,epitra,G Pitton .,epitra,Correct,0.9417515993118286,epitra,PREDICT
+P0893.jpg,D Cap,Dr. Camp,D-cap,Correct,0.9669134020805359,D-cap,PREDICT
+P0897.jpg,Algin,Argyios .,Algin,Correct,0.993462860584259,Algin,PREDICT
+P0899.jpg,Barbit,Baxbit .,Barbit,Correct,0.999321460723877,Barbit,PREDICT
+P0902.jpg,Normen,normers .,Normens,Potential Dangerous Substitution,0.9939180016517639,Normens,PREDICT
+P0905.jpg,Neuro B,neurovo,Neuro-B,Correct,0.9999146461486816,Neuro-B,PREDICT
+P0906.jpg,Calboral,cabbool,calboral,Correct,0.9556484222412109,calboral,PREDICT
+P0912.jpg,Algin,Alge's,Algin,Correct,0.9995656609535217,Algin,PREDICT
+P0913.jpg,Neuro B,Neuro B,Neuro-B,Correct,0.9998545050621033,Neuro-B,PREDICT
+P0915.jpg,Desolon,Description,Desolon,Correct,0.9846786260604858,Desolon,PREDICT
+P0916.jpg,Seclo,3celo,Seclo,Correct,0.9962244033813477,Seclo,PREDICT
+P0919.jpg,Calboral,carposal,calboral,Correct,0.9866637587547302,calboral,PREDICT
+P0925.jpg,Calboral,calsovel,calboral,Correct,0.9572426080703735,calboral,PREDICT
+P0929.jpg,Gestrenol,G espsensi,Gestrenol,Correct,0.9108222723007202,Gestrenol,PREDICT
+P0931.jpg,Calboral DX,callboard #,Calboral-Dx,Correct,0.9923573732376099,Calboral-Dx,PREDICT
+P0932.jpg,Nexum,Nexum,Nexum,Correct,0.9993090033531189,Nexum,PREDICT
+P0934.jpg,Barbit,Bashoff,Barbit,Correct,0.94504714012146,Barbit,PREDICT
+P0936.jpg,Folzin,Fo.I 2.1.S.,Folzin,Correct,0.9990842938423157,Folzin,PREDICT
+P0938.jpg,Nexum,vexum .,Nexum,Correct,0.9997560381889343,Nexum,PREDICT
+P0940.jpg,Neuro,1 Viewers .,Neuro,Correct,0.9976316690444946,Neuro,PREDICT
+P0941.jpg,Acliz Plus,Aclo's plus,Acliz plus,Correct,0.8733216524124146,Acliz plus,PREDICT
+P0943.jpg,demelon,Description,Desolon,Potential Dangerous Substitution,0.9774130582809448,Desolon,PREDICT
+P0945.jpg,Nexum,Nexum .,Nexum,Correct,0.9998241662979126,Nexum,PREDICT
+P0946.jpg,Naprox,Naprox,Naprox,Correct,0.99812912940979,Naprox,PREDICT
+P0947.jpg,Neuro B,Neuro 13,Neuro-B,Correct,0.9997382164001465,Neuro-B,PREDICT
+P0950.jpg,Amitip,. Amini AIP .,Amitip,Correct,0.9922662973403931,Amitip,PREDICT
+P0952.jpg,Calboral-DX,cabbosal-DX .,Calboral-Dx,Correct,0.9917949438095093,Calboral-Dx,PREDICT
+P0955.jpg,Neuro-B,Neuro B.,Neuro-B,Correct,0.9999071359634399,Neuro-B,PREDICT
+P0956.jpg,Microgest,microgen .,Microgest,Correct,0.960523247718811,Microgest,PREDICT
+P0957.jpg,Nystat,NYSTAT,Nystat,Correct,0.862282395362854,Nystat,PREDICT
+P0958.jpg,Sefra,4 Seton .,Setra,Unrecognized / Outside Vocabulary,0.8720945715904236,Setra,PREDICT
+P0970.jpg,Avolac,Audlec,Avolac,Correct,0.9981142282485962,Avolac,PREDICT
+P0971.jpg,Dexter,2 1 Dextac .,Dexter,Correct,0.9906671047210693,Dexter,PREDICT
+P0972.jpg,Deuxil,1 Derixil .,Denixil,Potential Dangerous Substitution,0.9955623745918274,Denixil,PREDICT
+P0976.jpg,Tryptin,1 1 1 Type four .,Tryptin,Correct,0.9544262886047363,Tryptin,PREDICT
+P0978.jpg,Don A,# Brown .,Don A,Correct,0.9980230331420898,Don A,PREDICT
+P0980.jpg,Zovia,6 June,Zovic,Unrecognized / Outside Vocabulary,0.743626594543457,Zovic,PREDICT
+P0983.jpg,Paloxi,pelox .,Paloxi,Correct,0.8791999816894531,Paloxi,PREDICT
+P0987.jpg,Bilon,Bilom .,Bilan,Potential Dangerous Substitution,0.9935817718505859,Bilan,PREDICT
+P0989.jpg,Bartrocin,Boetsouin .,bactrocin,Potential Dangerous Substitution,0.9348782896995544,bactrocin,PREDICT
+P0994.jpg,Ecosprin,6 2 2 Excellence .,Ecospral,Unrecognized / Outside Vocabulary,0.8887608051300049,Ecospral,PREDICT
+P0996.jpg,m-lucas,men-fuls for,m-lucas,Correct,0.9994016885757446,m-lucas,PREDICT
+P0997.jpg,Dophylline,2 During this,Dophylline,Correct,0.9843018054962158,Dophylline,PREDICT
+P0998.jpg,Neuroxen,nempex .,Neuroxen,Correct,0.9999224543571472,Neuroxen,PREDICT
+P0999.jpg,Pregaba,2 1 Pregrade .,Pregate,Unrecognized / Outside Vocabulary,0.6518719792366028,ABSTAIN,ABSTAIN
+P1000.jpg,Calboral-DX,Celbone #,Calboral,Potential Dangerous Substitution,0.8901782035827637,Calboral,PREDICT
+P1005.jpg,Barbit,3rd St.,Barbit,Correct,0.978158175945282,Barbit,PREDICT
+P1006.jpg,gaviflux,Gain Flewler,Gaviflav,Unrecognized / Outside Vocabulary,0.8873891830444336,Gaviflav,PREDICT
+P1007.jpg,uliv,their,uliv,Correct,0.9954007863998413,uliv,PREDICT
+P1008.jpg,prolix,trobio,Protio,Potential Dangerous Substitution,0.897169291973114,Protio,PREDICT
+P1009.jpg,Zymet,2- 2-zone of,Zymef,Potential Dangerous Substitution,0.9784917831420898,Zymef,PREDICT
+P1010.jpg,Dexter,2 Dexted,Dexter,Correct,0.9998323917388916,Dexter,PREDICT
+P1012.jpg,gaviflux,Gaulfrogs .,Gaviflux,Correct,0.9824627637863159,Gaviflux,PREDICT
+P1014.jpg,M-lucas,0 miles . miles .,m-lucas,Correct,0.9999147653579712,m-lucas,PREDICT
+P1016.jpg,moxilin,moxilin .,moxilin,Correct,0.928398847579956,moxilin,PREDICT
+P1019.jpg,Alodic,1 Alodic,aloxic,Unrecognized / Outside Vocabulary,0.6876125335693359,ABSTAIN,ABSTAIN
+P1023.jpg,Dexter,6 Dexte .,Dexter,Correct,0.9998757839202881,Dexter,PREDICT
+P1024.jpg,Escolex,2e surex .,Escilex,Potential Dangerous Substitution,0.9999251365661621,Escilex,PREDICT
+P1027.jpg,maxpro,annexless,Maxpro,Correct,0.8710018396377563,Maxpro,PREDICT
+P1028.jpg,Neuroxen,Newroven .,Neuroxen,Correct,0.9547891616821289,Neuroxen,PREDICT
+P1030.jpg,m-lucas,men-Lucas,m-lucas,Correct,0.9997580647468567,m-lucas,PREDICT
+P1031.jpg,doxoven,2nd Xoven .,Doxoven,Correct,0.999103844165802,Doxoven,PREDICT
+P1033.jpg,Xinc,6 x. in.c.,xinc,Correct,0.9392448663711548,xinc,PREDICT
+P1034.jpg,Xyril,0 4th.,xyril,Correct,0.9882499575614929,xyril,PREDICT
+P1039.jpg,Algin,2 Dr.,algin,Correct,0.9635027647018433,algin,PREDICT
+P1040.jpg,uliv,public,uliv,Correct,0.9967959523200989,uliv,PREDICT
+P1043.jpg,Dexter,2 Dexter .,Dexter,Correct,0.9997075796127319,Dexter,PREDICT
+P1044.jpg,Denixil,2 Derixil .,Denixil,Correct,0.8891472220420837,Denixil,PREDICT
+P1045.jpg,gaviflux,Gaulif Days .,Gaviflux,Correct,0.9956114292144775,Gaviflux,PREDICT
+P1046.jpg,nameton,nameton .,Namefon,Potential Dangerous Substitution,0.9990226626396179,Namefon,PREDICT
+P1049.jpg,Calboral,0 1 National,Calboral,Correct,0.9926862716674805,Calboral,PREDICT
+P1051.jpg,Dexter,2 Sex #,Dexter,Correct,0.9999754428863525,Dexter,PREDICT
+P1057.jpg,progest,2 Proset .,proset,Unrecognized / Outside Vocabulary,0.9435708522796631,proset,PREDICT
+P1061.jpg,Asynta,# A system to,Asynte,Unrecognized / Outside Vocabulary,0.9903282523155212,Asynte,PREDICT
+P1063.jpg,neuroxen,nemoxum .,Neuroxen,Correct,0.9998911619186401,Neuroxen,PREDICT
+P1064.jpg,mig,ning,mig,Correct,0.9738249778747559,mig,PREDICT
+P1067.jpg,zithrox,2 . 2 . 2.5throy .,Zibrox,Unrecognized / Outside Vocabulary,0.7230613827705383,Zibrox,PREDICT
+P1068.jpg,m-lucas,and upon,m-lucas,Correct,0.9999099969863892,m-lucas,PREDICT
+P1070.jpg,Fenadin,Fenash .,Fenadin,Correct,0.9942027926445007,Fenadin,PREDICT
+P1073.jpg,Fusid,1 Fusid .,Fusid,Correct,0.9969891905784607,Fusid,PREDICT
+P1075.jpg,Calboral,calfoon !,Calboral,Correct,0.9973964691162109,Calboral,PREDICT
+P1077.jpg,methomol,ome . The most,Melhomof,Unrecognized / Outside Vocabulary,0.6515763998031616,ABSTAIN,ABSTAIN
+P1078.jpg,Neugalin,xenzo in,Neuroclin,Unrecognized / Outside Vocabulary,0.8596276044845581,Neuroclin,PREDICT
+P1080.jpg,Flexi,5 Flexi .,Flexi,Correct,0.9581436514854431,Flexi,PREDICT
+P1081.jpg,Relentus,2 Relations .,Relenten,Potential Dangerous Substitution,0.8580312132835388,Relenten,PREDICT
+P1082.jpg,arth,4 April,Arth,Correct,0.9972416758537292,Arth,PREDICT
+P1084.jpg,nabumet,nabemet .,Nabumet,Correct,0.998184084892273,Nabumet,PREDICT
+P1086.jpg,Denixil,Denny's,Denixil,Correct,0.9994322657585144,Denixil,PREDICT
+P1088.jpg,folive,to live .,Folive,Correct,0.9383950233459473,Folive,PREDICT
+P1090.jpg,Zymef,zyme of fro .,Zymeffiro,Unrecognized / Outside Vocabulary,0.8135040998458862,Zymeffiro,PREDICT
+P1091.jpg,Dexter,2 1 Despite,Dexter,Correct,0.9999080300331116,Dexter,PREDICT
+P1092.jpg,Escilex,# Es ( rep.,Escilex,Correct,0.9995523691177368,Escilex,PREDICT
+P1095.jpg,neuroxen,nemoxed .,Neuroxen,Correct,0.9999808669090271,Neuroxen,PREDICT
+P1096.jpg,Calboral DX,hallomlox .,Calboral DX,Correct,0.9656011462211609,Calboral DX,PREDICT
+P1101.jpg,Cap. Folzin,carp . F018in.,Cap. Folzin,Correct,0.9289970397949219,Cap. Folzin,PREDICT
+P1102.jpg,Calboral,calboxal,calboral,Correct,0.9839957356452942,calboral,PREDICT
+P1106.jpg,Zimax,"2.000,",Zimaxo,Unrecognized / Outside Vocabulary,0.9670512676239014,Zimaxo,PREDICT
+P1109.jpg,gestrenol,Gespens ),Gestrenol,Correct,0.9925362467765808,Gestrenol,PREDICT
+P1110.jpg,Maxrin 0.4,maxrin 0.4 .,Maxrin 0.G,Unrecognized / Outside Vocabulary,0.9086313843727112,Maxrin 0.G,PREDICT
+P1112.jpg,Neurolin 50,Neumolin SD,Neurolin 50,Correct,0.9422802329063416,Neurolin 50,PREDICT
+P1113.jpg,neuroxen,2 Nemoxen .,Neuroxen,Correct,0.9999566078186035,Neuroxen,PREDICT
+P1114.jpg,Denixil 0.5,Denix ? 0.5,Denixil 0.5,Correct,0.9954622983932495,Denixil 0.5,PREDICT
+P1115.jpg,Lubilax 24,lubbilux 24,Lubilax 24,Correct,0.9962022304534912,Lubilax 24,PREDICT

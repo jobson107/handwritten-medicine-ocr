@@ -1,0 +1,487 @@
+Images,Text,Predicted,Fine_Tuned_Predicted,Baseline_Predicted,Correct
+P0006.jpg,Asynta,A Synta,Asynta,A Synta,True
+P0008.jpg,Econate,economic,Econate,economic,True
+P0009.jpg,Exeptim,3 Exemptions .,Exephim,3 Exemptions .,False
+P0013.jpg,T-Cef,T. left .,t-cef,T. left .,True
+P0014.jpg,Algin,Algin .,Algin,Algin .,True
+P0015.jpg,Dexter,Deep-pute .,Dexter,Deep-pute .,True
+P0017.jpg,Traxyl 500,"Treasury 1,1500s",iraxyll 500,"Treasury 1,1500s",False
+P0019.jpg,HPR DS,TI PR DS.,hards,TI PR DS.,False
+P0021.jpg,Galactorrhea,Gratoet on the A,Calactor,Gratoet on the A,False
+P0025.jpg,Flamex,""" FI agree x",Flamex,""" FI agree x",True
+P0027.jpg,Nimens,Nooming,Neomens,Nooming,False
+P0030.jpg,Sergel,6bengel .,Sergel,6bengel .,True
+P0031.jpg,Relvis,2 Retris,Relvis,2 Retris,True
+P0034.jpg,Furocef,Furocef .,Furocef,Furocef .,True
+P0038.jpg,RML,rpm l.,Racl,rpm l.,False
+P0042.jpg,Sergel,5B cryd .,Sergid,5B cryd .,False
+P0045.jpg,Doxycap,DOXYC a p.,Doxycap,DOXYC a p.,True
+P0046.jpg,Xpa,0 1 2xp.,XPa,0 1 2xp.,True
+P0048.jpg,Doxycap,2 Dosuy cap,Dorycap,2 Dosuy cap,False
+P0051.jpg,Cortan,corran .,Cortan,corran .,True
+P0057.jpg,Sulbactin,subsalin .,sulbolin,subsalin .,False
+P0058.jpg,RUPIN,rupin .,Rupin,rupin .,True
+P0061.jpg,Maxpro,naxpro,Naqro,naxpro,False
+P0064.jpg,Indever 10,indexer 10,Indever 10,indexer 10,True
+P0065.jpg,N-MAX 50,new-n-m.m.ack-sub.,N-Max 50,new-n-m.m.ack-sub.,True
+P0066.jpg,Sergel 20,6 See also,Seuclo,6 See also,False
+P0068.jpg,Profenid Gel,profend set,Profenord gel,profend set,False
+P0076.jpg,Tenocab,Tenno Cab .,Tenocab,Tenno Cab .,True
+P0077.jpg,Bislol 2.5mg,Bicycle style,Bicor Plus,Bicycle style,False
+P0080.jpg,Napadas,x lap Das .,nap das,x lap Das .,False
+P0081.jpg,Voligel,No list .,Volisal,No list .,False
+P0083.jpg,Radifil,Radifil,raditil,Radifil,False
+P0086.jpg,Voligel,voligel .,Voligel,voligel .,True
+P0088.jpg,Apeelo,A peelo,Apeclo,A peelo,False
+P0089.jpg,myolax,myolax,Myolax,myolax,True
+P0093.jpg,Frulae,Frulce,Frulac,Frulce,False
+P0094.jpg,Mixit,might .,Maxit,might .,False
+P0099.jpg,Vonocab,VONO cab,vonocab,VONO cab,True
+P0100.jpg,Etorix,RE torix .,Etorix,RE torix .,True
+P0101.jpg,Telmacal,Telmaeal .,Telmacal,Telmaeal .,True
+P0102.jpg,Rosu,1 Rosie .,Rosu,1 Rosie .,True
+P0105.jpg,Cora DX,Cora DX.,Cora-Dx,Cora DX.,False
+P0106.jpg,Dexnaaf,2 . DeXnaaf,Dexnaaf,2 . DeXnaaf,True
+P0108.jpg,Fixocard,Fixboard,Fixocard,Fixboard,True
+P0111.jpg,myotax,my otax .,myolax,my otax .,False
+P0112.jpg,Napronex,Nupsone x,Napronex,Nupsone x,True
+P0114.jpg,Klobid,K lobid,Ktabid,K lobid,False
+P0115.jpg,Montelon,mantelon .,Montelon,mantelon .,True
+P0116.jpg,Vonocab,VONO cats .,vonocab,VONO cats .,True
+P0117.jpg,Napa,6 Napa,Napa,6 Napa,True
+P0118.jpg,Esohil,E sohl .,Esotil,E sohl .,False
+P0120.jpg,Kinate,4 Kinate .,Kinate,4 Kinate .,True
+P0123.jpg,Ezylife,Ezy life .,Ezylife,Ezy life .,True
+P0124.jpg,Anustat ointment,Anustat ofnkment,Aristat ofintment,Anustat ofnkment,False
+P0128.jpg,Rupa,rupa .,napa,rupa .,False
+P0129.jpg,Montelon,# more .,Montelm,# more .,False
+P0134.jpg,Etorix,Etorin .,Etorix,Etorin .,True
+P0136.jpg,Renewix-SR,Reservyx -SR.,Reservix-SR,Reservyx -SR.,False
+P0137.jpg,Nexe,2 Next,Nexe,2 Next,True
+P0139.jpg,Scluprud,slupred .,solupred,slupred .,False
+P0140.jpg,Synogen,strongers .,Synogen,strongers .,True
+P0141.jpg,Indever,Index on,indever,Index on,True
+P0143.jpg,Bilaxe,Bilaxe,bilaxe,Bilaxe,True
+P0147.jpg,Clavutil,Clavutil,Clavutil,Clavutil,True
+P0148.jpg,TRD Couture,TRD Coutine .,trdcontive,TRD Coutine .,False
+P0149.jpg,Merthomol,metanol,metaconol,metanol,False
+P0152.jpg,Tryptin,Tryptin .,tryptin,Tryptin .,True
+P0157.jpg,Trilock 10,Trilock 10,Frilock 10,Trilock 10,False
+P0162.jpg,Limbix,limbix .,limix,limbix .,False
+P0164.jpg,Zo.mups,zo-meps .,Zo-mups,zo-meps .,False
+P0165.jpg,Mervan,merdau .,Merval,merdau .,False
+P0167.jpg,Coragen-D,Coralgem- D,Coralget-D,Coralgem- D,False
+P0169.jpg,prelics CR,poelico Cr,protein CR,poelico Cr,False
+P0171.jpg,Trilock 10,Trilock 10,Trilock 10,Trilock 10,True
+P0172.jpg,Brezofil,Boezofil,Brazotil,Boezofil,False
+P0174.jpg,Supp. Voltalin,suppu voltaliy .,Supp.Voltalin,suppu voltaliy .,False
+P0175.jpg,Elodep 5,Eldoep 5 .,Elodep 5,Eldoep 5 .,True
+P0176.jpg,Rifagut,Rifagur,Rifmet,Rifagur,False
+P0184.jpg,Nexum Mups 20,Nexe sweeps to,nexe mups 20,Nexe sweeps to,False
+P0187.jpg,Nexemig,nearing,Neumig,nearing,False
+P0188.jpg,Coragen-D,""" Corrigan - D",Coragen-D,""" Corrigan - D",True
+P0189.jpg,Neuroxen,narrowly .,Neuroxen,narrowly .,True
+P0193.jpg,Cildip 5,. C.IIDIP 5,Cildip 5,. C.IIDIP 5,True
+P0195.jpg,Indever 20,Indonesia 20,Indec 60,Indonesia 20,False
+P0196.jpg,Zo.mups 20,zo-oneeps 20,Zo-mups 20,zo-oneeps 20,False
+P0197.jpg,Mervax,mer Dan .,Merval,mer Dan .,False
+P0200.jpg,Clavutil,C1aureti1,Clavutil,C1aureti1,True
+P0202.jpg,Brezofil 200,Boezofil 200,Bnezofil 200,Boezofil 200,False
+P0203.jpg,Beklo,Bekio,Beklo,Bekio,True
+P0204.jpg,Rifagut,rifrequent,Rifaget,rifrequent,False
+P0209.jpg,Limtab,Limit to,linatab,Limit to,False
+P0210.jpg,Nexum Mups 20,areve much,Nexe mups,areve much,False
+P0211.jpg,Clavutil,Clavutil,clavutil,Clavutil,True
+P0212.jpg,Zolfin,zo ifin .,Zoltin,zo ifin .,False
+P0214.jpg,Zo.mups 20,20.umps .,Zo-mups,20.umps .,False
+P0215.jpg,Neuroxen,avensoxey .,Neuroxen,avensoxey .,True
+P0221.jpg,Elodep 5,Eldoge p 5,Elodep 5,Eldoge p 5,True
+P0222.jpg,Itokine,I to mine .,Itokine,I to mine .,True
+P0224.jpg,Rivotril,Rivoril,Rivotril,Rivoril,True
+P0225.jpg,Duoblock,D U. U.O. Block,Dueblock,D U. U.O. Block,False
+P0228.jpg,Itokine,Stoking,Itokine,Stoking,True
+P0230.jpg,Zo.mups 20,zo-songsboro,Zo-meprazole,zo-songsboro,False
+P0231.jpg,Atoz premium,Atoz preuning,Atorpremig,Atoz preuning,False
+P0233.jpg,TRD Coutine,TRD Coutine,trdcontive,TRD Coutine,False
+P0234.jpg,Beklo,Bekio,Beklo,Bekio,True
+P0236.jpg,Zo.mups 20,20-meapro 20,Zo-Meprazole,20-meapro 20,False
+P0239.jpg,Zolfin,zoi ju,Zoltin,zoi ju,False
+P0240.jpg,Coralgue D,cotalgem-D,Coragen-D,cotalgem-D,False
+P0241.jpg,Trilock 10,Trilock 10,Trilock 10,Trilock 10,True
+P0246.jpg,Ambrox,Ambrox,ambrox,Ambrox,True
+P0248.jpg,Texit,tex it .,texit,tex it .,True
+P0249.jpg,Esomand,Economy,esonax,Economy,False
+P0250.jpg,Rolac,Rolee,Rolac,Rolee,True
+P0251.jpg,Max dol,plexo doP,maxdol,plexo doP,False
+P0252.jpg,Bromen,Beo men .,blomen,Beo men .,False
+P0254.jpg,Macrobac,Mackobae,mecoroloxone,Mackobae,False
+P0256.jpg,clavutil,clavinti I,Clavutil,clavinti I,True
+P0259.jpg,Lestarin,1 2 Lesteron .,histacin,1 2 Lesteron .,False
+P0260.jpg,clavutil,ceavutil,Clavutil,ceavutil,True
+P0261.jpg,Esmax,Esson and,espral,Esson and,False
+P0273.jpg,Monfast,MON FAST,monfast,MON FAST,True
+P0274.jpg,Neopenem,Neopenern,Neopexem,Neopenern,False
+P0275.jpg,Dexter,dex the,dextal,dex the,False
+P0276.jpg,Emprelina,Empelin a,Emplina,Empelin a,False
+P0277.jpg,Maxsulin,mexulin .,Maxulin,mexulin .,False
+P0279.jpg,Clonapex,ctonage .,clonapex,ctonage .,True
+P0284.jpg,Torax,To re exc.,torax,To re exc.,True
+P0289.jpg,Rafino Forte,Ratino ) Forte,Ratinol Forte,Ratino ) Forte,False
+P0291.jpg,BONID,( 3. 3. 3. 3.,Bovid,( 3. 3. 3. 3.,False
+P0294.jpg,Nexum Mups 20,there are villages .,nexe mups,there are villages .,False
+P0297.jpg,Nexe,nex-,nexe,nex-,True
+P0298.jpg,Alc,AL C,alc,AL C,True
+P0306.jpg,Alcet,A1cet .,Alcet,A1cet .,True
+P0309.jpg,Abicon,African,abicon,African,True
+P0311.jpg,Kindial-D,kindful ID,Kindil-D,kindful ID,False
+P0312.jpg,Hemofir FZ,Hemsfir FZ,Hemofwz,Hemsfir FZ,False
+P0313.jpg,Brodin,Bresden .,Brodin,Bresden .,True
+P0315.jpg,Feup,Femp,Fsupp,Femp,False
+P0318.jpg,Bilaxe,Bilaxe,bilaxe,Bilaxe,True
+P0320.jpg,Vonocab,Vonocah .,vonocab,Vonocah .,True
+P0321.jpg,Itogut,I to quit,Itigut,I to quit,False
+P0324.jpg,Ezytake,Ezytake,eeftat,Ezytake,False
+P0325.jpg,Bilaxe,Biloxe .,bilaxe,Biloxe .,True
+P0327.jpg,Vonocab,Vonocab .,vonocab,Vonocab .,True
+P0329.jpg,Gintabac,Centabae,Gintabac,Centabae,True
+P0332.jpg,mixit,mixit .,mixit,mixit .,True
+P0337.jpg,Esohil,E sohl .,Esotil,E sohl .,False
+P0339.jpg,Ruchigold,Ruehigold,Ruchigold,Ruehigold,True
+P0340.jpg,Ciponaal,Cipronarf .,Cipronacef,Cipronarf .,False
+P0342.jpg,Vonocab,vonocab .,vonocab,vonocab .,True
+P0344.jpg,Montelon,montelon .,Montelon,montelon .,True
+P0345.jpg,Napa,nopa,napa,nopa,True
+P0346.jpg,Neopem,Neapem .,Neopenem,Neapem .,False
+P0347.jpg,Napxon,Nopxon .,Napxon,Nopxon .,True
+P0352.jpg,Alben,Alben,Alben,Alben,True
+P0353.jpg,Bilaxe,Bilaxe,bilaxe,Bilaxe,True
+P0354.jpg,Vonocab,Vomo cab .,vonocab,Vomo cab .,True
+P0356.jpg,Texit,Text,texit,Text,True
+P0357.jpg,Katomor,Ketoman .,Ketomor,Ketoman .,False
+P0364.jpg,Avolac,A volac.,Avolac,A volac.,True
+P0365.jpg,Viodin solution,woodin solitary,Vrodan Soluhm,woodin solitary,False
+P0368.jpg,Flamex,Florence .,Flamex,Florence .,True
+P0372.jpg,Telmacal,Telmacal,telmacal,Telmacal,True
+P0376.jpg,Dexnaaf,dexnaaf,Dexnaaf,dexnaaf,True
+P0377.jpg,Radifil,Radiifi I,raditil,Radiifi I,False
+P0379.jpg,Myolax,myolax,Myolax,myolax,True
+P0384.jpg,Bilaxe,Bilaxe,bilaxe,Bilaxe,True
+P0388.jpg,Apeclo,A pecko,Apeclo,A pecko,True
+P0394.jpg,Prestel,Prestel,prestel,Prestel,True
+P0396.jpg,Ecosprin,Ecosprin .,ecosprin,Ecosprin .,True
+P0397.jpg,Mixit,mixit .,mit,mixit .,False
+P0399.jpg,Dexnaaf,dexnaaf,Dexnaaf,dexnaaf,True
+P0400.jpg,Tojenta,Tojenta,tajenta,Tojenta,False
+P0405.jpg,Bilaxe,Bilaxe,bilaxe,Bilaxe,True
+P0411.jpg,Apeclo,A peelo,Apeclo,A peelo,True
+P0413.jpg,Prestel,Prustel,protein,Prustel,False
+P0414.jpg,Gestirenol,chestremol,Gestrenol,chestremol,False
+P0415.jpg,Coraleal,Coraleal,coralcal,Coraleal,False
+P0416.jpg,Orofer,0rofer .,orofer,0rofer .,True
+P0418.jpg,Xyflo,XYP.10,Xyflo,XYP.10,True
+P0419.jpg,Bilaxe,Bilaxe,bilaxe,Bilaxe,True
+P0422.jpg,Tryptin,Trophy .,tryptin,Trophy .,True
+P0426.jpg,Clavutil,Clavutil,clavutil,Clavutil,True
+P0427.jpg,Bilau,Bilau,Bilau,Bilau,True
+P0428.jpg,Trilock,To Block,trilock,To Block,True
+P0435.jpg,Levox,Levox,levox,Levox,True
+P0438.jpg,Brezofil,8 Brezofil,Brazofil,8 Brezofil,False
+P0439.jpg,Ambrox,arnbox,ambrox,arnbox,True
+P0441.jpg,Nexe,nex-,Nexe,nex-,True
+P0443.jpg,Itokine,Itoicing,itokine,Itoicing,True
+P0444.jpg,Nexe mups,6 Nexte maps,Nexeups,6 Nexte maps,False
+P0446.jpg,Bilaxe,Bil axe,bilaxe,Bil axe,True
+P0447.jpg,pantonix,paratoxix,pastorix,paratoxix,False
+P0451.jpg,melpred,melpeded,Melpred,melpeded,True
+P0453.jpg,Apeelo,A peelo,Apeclo,A peelo,False
+P0454.jpg,Telmidip,Telmicip,telmidip,Telmicip,True
+P0457.jpg,Napa,nap a,napa,nap a,True
+P0458.jpg,xyflo,By flo,Syflo,By flo,False
+P0459.jpg,Tuspel,Tuspel,Tuspel,Tuspel,True
+P0463.jpg,Nexe,n exc.,nexe,n exc.,True
+P0465.jpg,Telmiva,Tellmi ya,Telmiva,Tellmi ya,True
+P0468.jpg,Combicid,COM 3rd,Combred,COM 3rd,False
+P0470.jpg,Itokine,Itoicine,Itolcine,Itoicine,False
+P0471.jpg,Tryptin,Trypty .,Tryptin,Trypty .,True
+P0472.jpg,Nexe mups,nexe snups .,nexe mups,nexe snups .,True
+P0474.jpg,Inderal,indexals,indever,indexals,False
+P0475.jpg,Coralcal,Coxaca I,coral cal,Coxaca I,False
+P0477.jpg,Vonocab,6 VONS acts,Vonocab,6 VONS acts,True
+P0479.jpg,Rhinomist,rhinomist .,Rlinemist,rhinomist .,False
+P0482.jpg,Vonocab,vonoe ab,vonocab,vonoe ab,True
+P0484.jpg,Radifil,raditil,raditil,raditil,False
+P0485.jpg,Ralee,Rude,Ralee,Rude,True
+P0487.jpg,Rofixim,Rofixim .,Rofixim,Rofixim .,True
+P0490.jpg,kinate,kinate,Kinate,kinate,True
+P0492.jpg,ucrafate,U. Crofate .,ucefast,U. Crofate .,False
+P0494.jpg,Duracef,durance .,Duracef,durance .,True
+P0498.jpg,Napa,napa,Napa,napa,True
+P0503.jpg,Nexe mups,Nexemups,nexe mups,Nexemups,True
+P0504.jpg,Algin,Algin .,Algin,Algin .,True
+P0506.jpg,Kinate,Kinute,Kinate,Kinute,True
+P0507.jpg,Amilin,A milin .,amilin,A milin .,True
+P0511.jpg,Fylox,FYI ox,Fylox,FYI ox,True
+P0518.jpg,Normens,Normens .,normens,Normens .,True
+P0520.jpg,Vonocab,Vonocab,vonocab,Vonocab,True
+P0523.jpg,hemofix,Hemofiz,Hauofz,Hemofiz,False
+P0524.jpg,kindical D,kindical ID .,Kindral-D,kindical ID .,False
+P0525.jpg,Gestrenol,chestremol,Gestrenol,chestremol,True
+P0526.jpg,Feup,Femp,fesp,Femp,False
+P0527.jpg,Cidex,cider .,cidex,cider .,True
+P0532.jpg,Adovas,A dovas .,Adovas,A dovas .,True
+P0535.jpg,Nexe,nixon .,nexe,nixon .,True
+P0541.jpg,Texit,TEX it,texit,TEX it,True
+P0544.jpg,Seko,Se Ko,sclo,Se Ko,False
+P0546.jpg,Esonix,Fromix,fimix,Fromix,False
+P0547.jpg,K-flam,K- Flam,K-flam,K- Flam,True
+P0548.jpg,herpex,"Chan"" plx .",Gaupex,"Chan"" plx .",False
+P0549.jpg,Indo,In do,indo,In do,True
+P0551.jpg,Seko,5c.feo,Seko,5c.feo,True
+P0552.jpg,Seko,3 2/ 3,Seko,3 2/ 3,True
+P0554.jpg,Nexe,newcome .,nexe,newcome .,True
+P0555.jpg,Seko,5 eko,Seko,5 eko,True
+P0556.jpg,Indo,Tsu do,Indo,Tsu do,True
+P0558.jpg,Arlin,Arlin .,Arlin,Arlin .,True
+P0559.jpg,Ceevit,Coeirit,Ceevit,Coeirit,True
+P0561.jpg,Bilaxe,Bilaxe,bilaxe,Bilaxe,True
+P0562.jpg,Ezytake,Ezy take,extalac,Ezy take,False
+P0564.jpg,Anustat,Anustat,anistat,Anustat,False
+P0568.jpg,Dextac,Dextal,Dexter,Dextal,False
+P0569.jpg,Flexi,Plexi,Flexi,Plexi,True
+P0570.jpg,Beklo,Bek lo,Beklo,Bek lo,True
+P0571.jpg,Xiva,Xivo,Xiva,Xivo,True
+P0572.jpg,Xyflo,2XY. photo .,Xyflo,2XY. photo .,True
+P0573.jpg,Bilaxe,Bilaxe,bilaxe,Bilaxe,True
+P0575.jpg,Frenxit,Frenxit,Frenxit,Frenxit,True
+P0579.jpg,Nexe,n.n.exe,nexe,n.n.exe,True
+P0580.jpg,HPR DS,H.P.R-DS,hpr-Ds,H.P.R-DS,False
+P0582.jpg,Telmacal,Telmacal,telmacal,Telmacal,True
+P0584.jpg,Diaryl,Diary I,diet,Diary I,False
+P0586.jpg,Dexnaaf,DEXSAAF,Dexnaof,DEXSAAF,False
+P0589.jpg,Delanix,Delanix,delanix,Delanix,True
+P0590.jpg,Torax,Toxa x,torax,Toxa x,True
+P0596.jpg,Telmivas,Tellini vows,Telmivas,Tellini vows,True
+P0598.jpg,fusid,Fusid,Fusid,Fusid,True
+P0599.jpg,Anfree,Alfre,Amfree,Alfre,False
+P0602.jpg,escilex,E SLI up 5,Escilex 5,E SLI up 5,False
+P0603.jpg,Estes 300,. Estes 3.30,Estes 30,. Estes 3.30,False
+P0604.jpg,Lubilax,ubsilax .,Lubilax,ubsilax .,True
+P0606.jpg,Zimax,2 Library .,Zimax,2 Library .,True
+P0608.jpg,Xinc,""" Xtne",xinc,""" Xtne",True
+P0614.jpg,Bilan,Brian,Bilan,Brian,True
+P0615.jpg,Dexter,2 Deutsche .,Dexter,2 Deutsche .,True
+P0616.jpg,Deflacort,2 Deptans .,Deflacort,2 Deptans .,True
+P0619.jpg,DON A,""" Diploma .",Don A,""" Diploma .",True
+P0625.jpg,Dexter,2 Dexts .,Dexter,2 Dexts .,True
+P0627.jpg,Xyril,2 years of,xyril,2 years of,True
+P0629.jpg,Bilan,2 Asilan .,Bilan,2 Asilan .,True
+P0632.jpg,Deflacort,DeBlans,Deflacort,DeBlans,True
+P0640.jpg,Dexter,2 Dexter .,Dexter,2 Dexter .,True
+P0641.jpg,Emlidus,6 Emili des,Emlidus,6 Emili des,True
+P0642.jpg,lanolin,1 Vermolin .,Neurolin,1 Vermolin .,False
+P0646.jpg,norium,1 Novius .,Norium,1 Novius .,True
+P0648.jpg,voligel,voliget .,Voligel,voliget .,True
+P0650.jpg,Combicid,Centrified .,Combicid,Centrified .,True
+P0652.jpg,Neuroxen,neppoxers .,Neuroxen,neppoxers .,True
+P0655.jpg,m-lucas 10,m-lucenzo,m-lucas 10,m-lucenzo,True
+P0658.jpg,Dexter,2 1 1 1 1 2,Dexter,2 1 1 1 1 2,True
+P0660.jpg,Gefapix,2 1 Geography .,Cifapix,2 1 Geography .,False
+P0662.jpg,fexo,4 Ferro,Fexo,4 Ferro,True
+P0666.jpg,Neuroxen,Nemoxen .,Neuroxen,Nemoxen .,True
+P0667.jpg,radiflex,radship .,Radiflex,radship .,True
+P0670.jpg,Denixil,Denixil,Denixil,Denixil,True
+P0671.jpg,moxilin,amnoxilin .,Maxilin,amnoxilin .,False
+P0673.jpg,Fenadin,Fenadin .,Fenadin,Fenadin .,True
+P0675.jpg,Dexter,2 Depute-,Dexter,2 Depute-,True
+P0679.jpg,Neuroxen,numerous .,Neuroxen,numerous .,True
+P0680.jpg,Asynta,A Symta,Asynta,A Symta,True
+P0681.jpg,Dexter,2 Dexter .,Dexter,2 Dexter .,True
+P0683.jpg,bed,bed,bed,bed,True
+P0685.jpg,B. 50 forte,B. sofoske .,B. 50furte,B. sofoske .,False
+P0689.jpg,Toramax,1 Toramex .,Toramex,1 Toramex .,False
+P0691.jpg,arth,6 April,Arth,6 April,True
+P0693.jpg,Calbon,0 Carbon ),Calboral,0 Carbon ),False
+P0695.jpg,Flamfix,2 Flembix .,Flemfix,2 Flembix .,False
+P0697.jpg,Neuroxen,1 1 Numerous,Neuroxen,1 1 Numerous,True
+P0699.jpg,m-lucas,# ss. In cas .,m-lucas,# ss. In cas .,True
+P0702.jpg,Xyril,1 XXVI,xyril,1 XXVI,True
+P0704.jpg,Dexter,2 Deputy .,Dexter,2 Deputy .,True
+P0709.jpg,Escilex,6 E suilex,Escilex,6 E suilex,True
+P0710.jpg,vigorex,vi agree,vigorex,vi agree,True
+P0712.jpg,E-vit,E-e-n.f.,E-vit,E-e-n.f.,True
+P0719.jpg,Alfane,1 . 1/1-frame .,Alfane,1 . 1/1-frame .,True
+P0726.jpg,Care,cave .,Cane,cave .,False
+P0730.jpg,Gintex,6th century .,Gintex,6th century .,True
+P0733.jpg,clacef,clicle of,clacef,clicle of,True
+P0736.jpg,Deflacort,2 Deshas,Deflacort,2 Deshas,True
+P0739.jpg,denixil,2 1 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2,Denixil,2 1 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2,True
+P0740.jpg,folzin,POL 2 in,Polzin,POL 2 in,False
+P0741.jpg,Calboral,calboreal,calboral,calboreal,True
+P0742.jpg,esprazo,12 References,Esprazo,12 References,True
+P0744.jpg,acliz plus,selflies,Gcliz- plus,selflies,False
+P0745.jpg,geolan,4 errors .,Gesfon,4 errors .,False
+P0746.jpg,naprox,""" Neaprox",Naprox,""" Neaprox",True
+P0749.jpg,Zimax,""" 21"" max",Zimax,""" 21"" max",True
+P0751.jpg,Neuro B,Nenzo B,Neuro-B,Nenzo B,False
+P0752.jpg,Calboral,calliboreal,calboral,calliboreal,True
+P0753.jpg,Amitip,Anni hip,Amitip,Anni hip,True
+P0754.jpg,Calboral,cellovel .,calboral,cellovel .,True
+P0755.jpg,folzin,1012 in.,Folzin,1012 in.,True
+P0756.jpg,Esprazo,bes psalzo,Esprazo,bes psalzo,True
+P0759.jpg,Geolan,gismos,Gesfon,gismos,False
+P0764.jpg,Napa,NCAP a,Napa,NCAP a,True
+P0770.jpg,Neuro B,Neuro B,Neuro-B,Neuro B,False
+P0771.jpg,Napa,napa,Napa,napa,True
+P0774.jpg,Allygest,AILY year .,Allygest,AILY year .,True
+P0775.jpg,Naprosyn,naprosy n,Naprosyn,naprosy n,True
+P0777.jpg,Dekalin,""" DeKalin-",Dekalin,""" DeKalin-",True
+P0779.jpg,Neuro,""" New 80 .",Neuro,""" New 80 .",True
+P0780.jpg,Calboral,calbertal .,calboral,calbertal .,True
+P0781.jpg,Flugal,frugal .,Flugal,frugal .,True
+P0783.jpg,A-fun,A.A.FUN,A-fun,A.A.FUN,True
+P0784.jpg,Epitra,& Petru,epitra,& Petru,True
+P0786.jpg,calboral,0albosal,calboral,0albosal,True
+P0787.jpg,Folzin,Pol 2 in.,Folzin,Pol 2 in.,True
+P0790.jpg,Neuro,Newro,Neuro,Newro,True
+P0793.jpg,Nexum Mups,Vexumumps,Nexum Mups,Vexumumps,True
+P0797.jpg,Geolan,Gears's,Geoton,Gears's,False
+P0803.jpg,Esprazo,B spruzo,Esprazo,B spruzo,True
+P0804.jpg,Neuro,neurs,Neuro,neurs,True
+P0807.jpg,epitra,6 Peinsa,epitora,6 Peinsa,False
+P0809.jpg,Calboral,calboscil .,calboral,calboscil .,True
+P0814.jpg,Microgest,"Microsoft ,",Microgest,"Microsoft ,",True
+P0816.jpg,Calboral,eal bosal,calboral,eal bosal,True
+P0817.jpg,Folzin,folvin .,Folzin,folvin .,True
+P0819.jpg,viset,visier .,viset,visier .,True
+P0825.jpg,Neuro,new ro .,Neuro,new ro .,True
+P0827.jpg,Naprox,NAP ROX,Naprox,NAP ROX,True
+P0829.jpg,Lecor,Le Coix,Lecor,Le Coix,True
+P0830.jpg,Amitip,Aoni H.P.,Amitip,Aoni H.P.,True
+P0832.jpg,Folzin,folain .,Folzin,folain .,True
+P0837.jpg,geolan,6 Geasons .,Geston,6 Geasons .,False
+P0838.jpg,Fenix-v,Fesix-v.,Fenix-V,Fesix-v.,True
+P0840.jpg,Nexum,vexum .,Nexum,vexum .,True
+P0841.jpg,Neuro,1 News .,Neuro,1 News .,True
+P0842.jpg,Combicid,combileid,Combicid,combileid,True
+P0846.jpg,demelon,Demolo I,Desolon,Demolo I,False
+P0847.jpg,Nexum,Nexum .,Nexum,Nexum .,True
+P0849.jpg,Dekalin,Dekalin .,Dekalin,Dekalin .,True
+P0855.jpg,Folzin,F 6/2 in.,Folzin,F 6/2 in.,True
+P0856.jpg,Esprazo,Espsato,Esprazo,Espsato,True
+P0857.jpg,Algin,Alge's,Algin,Alge's,True
+P0861.jpg,Calboral,call school .,Calboral,call school .,True
+P0862.jpg,Folzin,folvin-,Folzin,folvin-,True
+P0863.jpg,Nexum,NERum .,Nexum,NERum .,True
+P0865.jpg,zimax,minax .,Zimax,minax .,True
+P0867.jpg,Neuro,1veuro .,Neuro,1veuro .,True
+P0870.jpg,Dekalin,2 Dekeelin .,Dekalin,2 Dekeelin .,True
+P0871.jpg,Naprox,NAP BOX,Naprox,NAP BOX,True
+P0874.jpg,Neuro,Never,Neuro,Never,True
+P0875.jpg,Calboral,callboard,calboral,callboard,True
+P0876.jpg,Amitip,Agnitip .,Amitip,Agnitip .,True
+P0882.jpg,zimax,zimax,Zimax,zimax,True
+P0884.jpg,Gestrenol,Germany,Gesfrenol,Germany,False
+P0887.jpg,Naprox,naprox .,Naprox,naprox .,True
+P0892.jpg,epitra,G Pitton .,epitra,G Pitton .,True
+P0893.jpg,D Cap,Dr. Camp,D-cap,Dr. Camp,False
+P0897.jpg,Algin,Argyios .,Algin,Argyios .,True
+P0899.jpg,Barbit,Baxbit .,Barbit,Baxbit .,True
+P0902.jpg,Normen,normers .,Normens,normers .,False
+P0905.jpg,Neuro B,neurovo,Neuro-B,neurovo,False
+P0906.jpg,Calboral,cabbool,calboral,cabbool,True
+P0912.jpg,Algin,Alge's,Algin,Alge's,True
+P0913.jpg,Neuro B,Neuro B,Neuro-B,Neuro B,False
+P0915.jpg,Desolon,Description,Desolon,Description,True
+P0916.jpg,Seclo,3celo,Seclo,3celo,True
+P0919.jpg,Calboral,carposal,calboral,carposal,True
+P0925.jpg,Calboral,calsovel,calboral,calsovel,True
+P0929.jpg,Gestrenol,G espsensi,Gestrenol,G espsensi,True
+P0931.jpg,Calboral DX,callboard #,Calboral-Dx,callboard #,False
+P0932.jpg,Nexum,Nexum,Nexum,Nexum,True
+P0934.jpg,Barbit,Bashoff,Barbit,Bashoff,True
+P0936.jpg,Folzin,Fo.I 2.1.S.,Folzin,Fo.I 2.1.S.,True
+P0938.jpg,Nexum,vexum .,Nexum,vexum .,True
+P0940.jpg,Neuro,1 Viewers .,Neuro,1 Viewers .,True
+P0941.jpg,Acliz Plus,Aclo's plus,Acliz plus,Aclo's plus,True
+P0943.jpg,demelon,Description,Desolon,Description,False
+P0945.jpg,Nexum,Nexum .,Nexum,Nexum .,True
+P0946.jpg,Naprox,Naprox,Naprox,Naprox,True
+P0947.jpg,Neuro B,Neuro 13,Neuro-B,Neuro 13,False
+P0950.jpg,Amitip,. Amini AIP .,Amitip,. Amini AIP .,True
+P0952.jpg,Calboral-DX,cabbosal-DX .,Calboral-Dx,cabbosal-DX .,True
+P0955.jpg,Neuro-B,Neuro B.,Neuro-B,Neuro B.,True
+P0956.jpg,Microgest,microgen .,Microgest,microgen .,True
+P0957.jpg,Nystat,NYSTAT,Nystat,NYSTAT,True
+P0958.jpg,Sefra,4 Seton .,Setra,4 Seton .,False
+P0970.jpg,Avolac,Audlec,Avolac,Audlec,True
+P0971.jpg,Dexter,2 1 Dextac .,Dexter,2 1 Dextac .,True
+P0972.jpg,Deuxil,1 Derixil .,Denixil,1 Derixil .,False
+P0976.jpg,Tryptin,1 1 1 Type four .,Tryptin,1 1 1 Type four .,True
+P0978.jpg,Don A,# Brown .,Don A,# Brown .,True
+P0980.jpg,Zovia,6 June,Zovic,6 June,False
+P0983.jpg,Paloxi,pelox .,Paloxi,pelox .,True
+P0987.jpg,Bilon,Bilom .,Bilan,Bilom .,False
+P0989.jpg,Bartrocin,Boetsouin .,bactrocin,Boetsouin .,False
+P0994.jpg,Ecosprin,6 2 2 Excellence .,Ecospral,6 2 2 Excellence .,False
+P0996.jpg,m-lucas,men-fuls for,m-lucas,men-fuls for,True
+P0997.jpg,Dophylline,2 During this,Dophylline,2 During this,True
+P0998.jpg,Neuroxen,nempex .,Neuroxen,nempex .,True
+P0999.jpg,Pregaba,2 1 Pregrade .,Pregate,2 1 Pregrade .,False
+P1000.jpg,Calboral-DX,Celbone #,Calboral,Celbone #,False
+P1005.jpg,Barbit,3rd St.,Barbit,3rd St.,True
+P1006.jpg,gaviflux,Gain Flewler,Gaviflav,Gain Flewler,False
+P1007.jpg,uliv,their,uliv,their,True
+P1008.jpg,prolix,trobio,Protio,trobio,False
+P1009.jpg,Zymet,2- 2-zone of,Zymef,2- 2-zone of,False
+P1010.jpg,Dexter,2 Dexted,Dexter,2 Dexted,True
+P1012.jpg,gaviflux,Gaulfrogs .,Gaviflux,Gaulfrogs .,True
+P1014.jpg,M-lucas,0 miles . miles .,m-lucas,0 miles . miles .,True
+P1016.jpg,moxilin,moxilin .,moxilin,moxilin .,True
+P1019.jpg,Alodic,1 Alodic,aloxic,1 Alodic,False
+P1023.jpg,Dexter,6 Dexte .,Dexter,6 Dexte .,True
+P1024.jpg,Escolex,2e surex .,Escilex,2e surex .,False
+P1027.jpg,maxpro,annexless,Maxpro,annexless,True
+P1028.jpg,Neuroxen,Newroven .,Neuroxen,Newroven .,True
+P1030.jpg,m-lucas,men-Lucas,m-lucas,men-Lucas,True
+P1031.jpg,doxoven,2nd Xoven .,Doxoven,2nd Xoven .,True
+P1033.jpg,Xinc,6 x. in.c.,xinc,6 x. in.c.,True
+P1034.jpg,Xyril,0 4th.,xyril,0 4th.,True
+P1039.jpg,Algin,2 Dr.,algin,2 Dr.,True
+P1040.jpg,uliv,public,uliv,public,True
+P1043.jpg,Dexter,2 Dexter .,Dexter,2 Dexter .,True
+P1044.jpg,Denixil,2 Derixil .,Denixil,2 Derixil .,True
+P1045.jpg,gaviflux,Gaulif Days .,Gaviflux,Gaulif Days .,True
+P1046.jpg,nameton,nameton .,Namefon,nameton .,False
+P1049.jpg,Calboral,0 1 National,Calboral,0 1 National,True
+P1051.jpg,Dexter,2 Sex #,Dexter,2 Sex #,True
+P1057.jpg,progest,2 Proset .,proset,2 Proset .,False
+P1061.jpg,Asynta,# A system to,Asynte,# A system to,False
+P1063.jpg,neuroxen,nemoxum .,Neuroxen,nemoxum .,True
+P1064.jpg,mig,ning,mig,ning,True
+P1067.jpg,zithrox,2 . 2 . 2.5throy .,Zibrox,2 . 2 . 2.5throy .,False
+P1068.jpg,m-lucas,and upon,m-lucas,and upon,True
+P1070.jpg,Fenadin,Fenash .,Fenadin,Fenash .,True
+P1073.jpg,Fusid,1 Fusid .,Fusid,1 Fusid .,True
+P1075.jpg,Calboral,calfoon !,Calboral,calfoon !,True
+P1077.jpg,methomol,ome . The most,Melhomof,ome . The most,False
+P1078.jpg,Neugalin,xenzo in,Neuroclin,xenzo in,False
+P1080.jpg,Flexi,5 Flexi .,Flexi,5 Flexi .,True
+P1081.jpg,Relentus,2 Relations .,Relenten,2 Relations .,False
+P1082.jpg,arth,4 April,Arth,4 April,True
+P1084.jpg,nabumet,nabemet .,Nabumet,nabemet .,True
+P1086.jpg,Denixil,Denny's,Denixil,Denny's,True
+P1088.jpg,folive,to live .,Folive,to live .,True
+P1090.jpg,Zymef,zyme of fro .,Zymeffiro,zyme of fro .,False
+P1091.jpg,Dexter,2 1 Despite,Dexter,2 1 Despite,True
+P1092.jpg,Escilex,# Es ( rep.,Escilex,# Es ( rep.,True
+P1095.jpg,neuroxen,nemoxed .,Neuroxen,nemoxed .,True
+P1096.jpg,Calboral DX,hallomlox .,Calboral DX,hallomlox .,True
+P1101.jpg,Cap. Folzin,carp . F018in.,Cap. Folzin,carp . F018in.,True
+P1102.jpg,Calboral,calboxal,calboral,calboxal,True
+P1106.jpg,Zimax,"2.000,",Zimaxo,"2.000,",False
+P1109.jpg,gestrenol,Gespens ),Gestrenol,Gespens ),True
+P1110.jpg,Maxrin 0.4,maxrin 0.4 .,Maxrin 0.G,maxrin 0.4 .,False
+P1112.jpg,Neurolin 50,Neumolin SD,Neurolin 50,Neumolin SD,True
+P1113.jpg,neuroxen,2 Nemoxen .,Neuroxen,2 Nemoxen .,True
+P1114.jpg,Denixil 0.5,Denix ? 0.5,Denixil 0.5,Denix ? 0.5,True
+P1115.jpg,Lubilax 24,lubbilux 24,Lubilax 24,lubbilux 24,True
